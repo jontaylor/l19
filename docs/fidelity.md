@@ -6,6 +6,52 @@ routing and hidden states. Compare the complete distributions before
 sampling. There is no chat template, generated continuation, tool use, judge,
 agent trace or answer grading. The text and outputs serve measurement only.
 
+## Results on 24 documents, 17 December 2026
+
+L19S was closer to the original on 21 of 24 documents by mean
+full-vocabulary KL divergence. The mean was **60.9% lower** than Mia
+EXL3 v3 across this panel. The Python subset went the other way, with
+two of its four files favouring each quant.
+
+| Compared with original | Mean KL, nats | Same top token | Top-five overlap | Change in sampled NLL, nats |
+| --- | ---: | ---: | ---: | ---: |
+| Independent original repeat | 0 | 768/768 | 3,840/3,840 | 0 |
+| L19S | 0.012986 | 759/768 | 3,443/3,840 | +0.000724 |
+| Mia EXL3 v3 | 0.033202 | 750/768 | 3,299/3,840 | +0.019267 |
+
+Each document contributed 32 positions from a 4,096-token input.
+The mean paired KL difference (L19S minus Mia) was −0.020216 nats.
+The 95% bootstrap interval conditional on these six domains was
+[−0.028375, −0.012255]. Omitting any one domain left the mean
+difference negative, ranging from −0.024465 to −0.013939 nats.
+
+| Domain | L19S KL | Mia KL | Documents with lower L19S KL |
+| --- | ---: | ---: | ---: |
+| Fiction | 0.012033 | 0.027264 | 3/4 |
+| Science | 0.011832 | 0.063433 | 4/4 |
+| Multilingual prose | 0.037118 | 0.076569 | 4/4 |
+| Python | 0.009448 | 0.008419 | 2/4 |
+| Lean mathematics | 0.006380 | 0.013769 | 4/4 |
+| Structured JSON | 0.001107 | 0.009758 | 4/4 |
+
+The original assigned high probability to many observed next tokens.
+Its sampled NLL averaged 0.271 nats and only 0.025 on Python.
+The corpus may include familiar material. Top-token agreement has little
+room to distinguish the models here. This result describes distribution
+drift on these texts. It cannot establish superiority on unfamiliar
+problems, isolate the effect of calibration or predict agent performance.
+Mia also changes non-expert weights. The longer suites remain unmeasured.
+
+The two-rank offline reader closed each sequence before the next.
+It repeated the short input below before and after the first panel
+document. Each rank reproduced the earlier reference slice for its
+model exactly. Mia used local packed Engram tables and kept each of
+the 40 layers resident after one load per rank. The original repeat
+in fresh processes matched every saved float byte for byte. A separate
+scalar calculation for one position per document per comparison agreed
+with the scorer within 1.4 × 10⁻¹⁵. See the [per-position measurements,
+paired intervals and digests](../benchmarks/panel-numerical.json).
+
 ## First check on the two Sparks, 17 December 2026
 
 One 128-token excerpt of RFC 8259, including BOS, with eight sampled
@@ -34,8 +80,7 @@ accounts for 85.4% of the sum of the eight signed KL differences.
 These positions include BOS and predictable header text. They give no
 reliable estimate of average model quality. The comparison includes
 differences in runtime arithmetic between the original MXFP4 and L19S
-paths. A whole-package Mia comparison
-also changes non-expert matrices. No causal claim about calibration follows.
+paths. A whole-package Mia comparison also changes non-expert matrices.
 
 ## Fixed inputs
 

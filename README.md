@@ -28,9 +28,11 @@ Language quality, coding success and inference speed require separate tests.
 See [inputs, raw results and reproduction](docs/comparison.md).
 
 The [Mia comparison](docs/comparison.md#mia-29-bpw) uses the same ten experts.
-The [full-vocabulary test](docs/fidelity.md) measures how much the
-next-token distribution changes on fixed public text. Its first run
-checks the measurement on eight positions in one document.
+In the [full-vocabulary comparison](docs/fidelity.md), L19S had lower
+mean KL divergence from the original on 21 of 24 public documents.
+Across 768 positions the means were 0.01299 nats for L19S and 0.03320
+for Mia. Mia had the lower mean on the four Python files. This measures
+how closely the two packages preserve next-token probabilities.
 
 ## Try it
 

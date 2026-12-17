@@ -1,5 +1,6 @@
 import json
 import math
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -160,6 +161,34 @@ def test_paired_bootstrap():
     out = f.paired(x, groups)
     assert out["drop_domain_kl_nats"] == {"a": 1, "b": -1}
     assert out["paired_95pct_conditional_on_domains"]["kl_nats"] == [0, 0]
+
+
+def test_panel_report_from_saved_rows():
+    report = json.loads(Path(f.__file__).with_name("panel-numerical.json").read_text())
+    docs = list(inputs("panel"))
+    names = [d["name"] for d in docs]
+    domains = [d["domain"] for d in docs]
+    runs = report["runs"]
+    assert runs["repeat"]["sha256"] == runs["original"]["sha256"]
+    for arm, checkpoint in f.MODELS.items():
+        assert runs[arm]["checkpoint"] == checkpoint
+        assert runs[arm]["plan"] == report["plan"] == f.PINS["panel"]
+        assert set(runs[arm]["sha256"]) == set(names)
+
+    means = {}
+    for arm, result in report["results"].items():
+        rows = np.array([result["rows"][name] for name in names])
+        assert rows.shape == (24, 32, 5) and np.isfinite(rows).all()
+        means[arm] = rows.mean(axis=1)
+        assert f.stats(means[arm]) == pytest.approx(result["document_mean"])
+        for domain in set(domains):
+            subset = means[arm][np.asarray(domains) == domain]
+            expected = dict(f.stats(subset), documents=len(subset))
+            assert expected == pytest.approx(result["by_domain"][domain])
+    paired = f.paired(means["l19"] - means["mia"], domains)
+    for key, values in paired.items():
+        for metric, value in values.items():
+            np.testing.assert_allclose(value, report["paired"][key][metric])
 
 
 def test_nested_and_disjoint():
