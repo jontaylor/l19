@@ -1,0 +1,1794 @@
+[
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py11",
+    "sha256": "896a7b3216ec8656e73a3774786a8b4e4777ef045e05449345de591d6baa4154",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/zipfile/__init__.py"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean17",
+    "sha256": "ee02c4754557692a4f052814dde2cfde3555eeb453bc20035b141dac0ddb717a",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Algebra/Group/Hom/Defs.lean"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg60517",
+    "sha256": "b294f582e3ea662a1c7308d05329fefe35f2c01021246ef3bb899c18060278a7",
+    "url": "https://www.gutenberg.org/cache/epub/60517/pg60517.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv10",
+    "sha256": "993d1c8e46e3b7e54ebc514f2eb3dc9436bf55a9ce2a129eb12108359a17dd14",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/imgproc/src/drawing.cpp"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg78983",
+    "sha256": "cfc0fc6f6390c2de3657a98dc45f069d6c0365f9ed919bf368ac8ba173f2853e",
+    "url": "https://www.gutenberg.org/cache/epub/78983/pg78983.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg74087",
+    "sha256": "64f49ae3ac6892b76baa33344f92890210bf1e13184d411436e322dada797de7",
+    "url": "https://www.gutenberg.org/cache/epub/74087/pg74087.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch25",
+    "sha256": "2371e0b94d758494f45536ae74cf5ddfd8dd6fa553728104dcf9b0e9fac36024",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/yamllint.json"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg63792",
+    "sha256": "5b12daf137f3c6bbc99a00c630a22f1b2073901dffef4a0fd977a56e14c3c08c",
+    "url": "https://www.gutenberg.org/cache/epub/63792/pg63792.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv03",
+    "sha256": "5d245ec4f3899a8999f44a28dcee96681f47f98c9d28c18ebd0dd81132c19938",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/core/src/matrix.cpp"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc05",
+    "sha256": "adabb31741f73aed4455db62af748b16b85d71e2e635adf5199741c91e61f36f",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/tutorial/classes.rst"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc8785",
+    "sha256": "63d52294eb0e3f0014174288186d388b4ddbf2c67d1ce8af1d9726eb0c3ab240",
+    "url": "https://www.rfc-editor.org/rfc/rfc8785.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg59629",
+    "sha256": "c8e889139b6b067a63d5ea11935de95810283b3c171cb474f78604f2c1421745",
+    "url": "https://www.gutenberg.org/cache/epub/59629/pg59629.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg65699",
+    "sha256": "ddc18189350118529c23b42e98e581d2c15c5ef4191402b4ca8be890f54a4f22",
+    "url": "https://www.gutenberg.org/cache/epub/65699/pg65699.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg78841",
+    "sha256": "86c981f4d144f6873b19aa5ed5224f743936aeebb23de618dec617734f799eb8",
+    "url": "https://www.gutenberg.org/cache/epub/78841/pg78841.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg76593",
+    "sha256": "0c7ef4af7fa00957bddc9aa095473df2d0ef545ca171d1bde5494ca7cca75fb9",
+    "url": "https://www.gutenberg.org/cache/epub/76593/pg76593.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg75664",
+    "sha256": "1a66ff69c91db1d4874415796d0013b4f6b5a0e816efe4d5d04d280d7d16e32d",
+    "url": "https://www.gutenberg.org/cache/epub/75664/pg75664.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv01",
+    "sha256": "21f2c9f92c867c6148ad2fc992f09bd4f9d0a2326a87029422ca4b4d37fd0047",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/core/src/arithm.cpp"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg62076",
+    "sha256": "3b34ed24ddccfce21e8d9fdc8cbb1039ee9eb099288c32d239092aa5a521bc8a",
+    "url": "https://www.gutenberg.org/cache/epub/62076/pg62076.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg61248",
+    "sha256": "c2c302999f9876d873bee8d2fcb0c42ad813ab21f14959ed1e8f05aeb8d168dc",
+    "url": "https://www.gutenberg.org/cache/epub/61248/pg61248.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg60072",
+    "sha256": "b20f0cb863d8abb88b537fa720b244a56250d92d11ca6091a3c0bcddf6290ac2",
+    "url": "https://www.gutenberg.org/cache/epub/60072/pg60072.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch22",
+    "sha256": "023918145967ef4f8e85b8e31f3b90200bab265eae02ca42d830661c40d7a4ef",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/zarf.json"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "sp04",
+    "sha256": "4d65f6b4876612c61d5c4e68505cac33ada350acb6d2e34565abd6b1d78212ec",
+    "url": "https://raw.githubusercontent.com/scipy/scipy/v1.16.1/scipy/signal/_signaltools.py"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv05",
+    "sha256": "c92b6016fcbdf8a5451bfdc4382a906263b058080880218f7ee28b89f7d1ffd6",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/features2d/src/sift.dispatch.cpp"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg64499",
+    "sha256": "3736d4ac93a9b188cc8e263c1841885f516a3de98a8b51e32c42c184b62a5ffe",
+    "url": "https://www.gutenberg.org/cache/epub/64499/pg64499.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv13",
+    "sha256": "452bc146c6b7bcd81625502d344ba2e0a473e7cff6215b3c738045a1fff9d45c",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/objdetect/src/cascadedetect.cpp"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg61331",
+    "sha256": "00d21a0ca94668b13d017f3d599d5c87a447485b58d892c556179c84fa47bc1d",
+    "url": "https://www.gutenberg.org/cache/epub/61331/pg61331.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg75392",
+    "sha256": "86c3044cc930014cab9bf67c9a4b1a648ed671a8153f374f41041692e8a183a4",
+    "url": "https://www.gutenberg.org/cache/epub/75392/pg75392.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9651",
+    "sha256": "fe27f2ec8819911afbe4bd11f6fcb947580da4c49e5423a1fff960e252ced26d",
+    "url": "https://www.rfc-editor.org/rfc/rfc9651.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg61723",
+    "sha256": "1103f3ba0d02a794e68ebcb1e6b11a8c37bf7b43329a77a4f6bf940528bd908e",
+    "url": "https://www.gutenberg.org/cache/epub/61723/pg61723.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch16",
+    "sha256": "5bab79a687f14b1c147aeafb7eb0491a845d13b0bd6904abc26b08a819794361",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/nest-cli.json"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg79816",
+    "sha256": "67b14c356ad7e194ce39969fa637d1c54b41d3b927ab23478e2a84a34363dd70",
+    "url": "https://www.gutenberg.org/cache/epub/79816/pg79816.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc06",
+    "sha256": "82c3f4f15529b4d9a44bc63dcca7d5e369a40832f98c7d3df9c62c7ebb8207be",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/datetime.rst"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean12",
+    "sha256": "619219407f191b1bde0a77e35fbf441f01f50530205782a1c53db5fa2872bfe6",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Analysis/Calculus/FDeriv/Basic.lean"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean01",
+    "sha256": "857518467c4a9360280790e494e887e253223d839bdb14b823ef513d3a79e676",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/Set/Lattice.lean"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean08",
+    "sha256": "38d7fe31706fec12f44d5f63b3a4ec411f26e9e19697f55d4a79d57fff651b8f",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Algebra/Polynomial/Degree/Operations.lean"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv08",
+    "sha256": "7193e605b4347e11400b7e4c821b4f21800d0ebff061acfc83beb90d426083d3",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/dnn/src/layers/convolution_layer.cpp"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg58668",
+    "sha256": "92040d75a7e48e54bfbec97e45c9fc9de57ec2591486011d15fde4e64c5c5637",
+    "url": "https://www.gutenberg.org/cache/epub/58668/pg58668.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch09",
+    "sha256": "1c6fe69729cb1dd2afb3602a4c91d82a6ed3b4800bf98119766dec1f7877105f",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/cargo.json"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg78459",
+    "sha256": "0899b0b87fc62750c2d321070c6ae061ae1d16c3f89966cf1a7d17c454d2ed68",
+    "url": "https://www.gutenberg.org/cache/epub/78459/pg78459.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg74176",
+    "sha256": "89cbb8721203eef4c7f451efd0b64ab9f95da98ab2204f8ea6a570f847330933",
+    "url": "https://www.gutenberg.org/cache/epub/74176/pg74176.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg75813",
+    "sha256": "5833f4d8b8c4ed4d3b849d09b78f84b26b9ceeb90f65c692f474009ff4e5bf83",
+    "url": "https://www.gutenberg.org/cache/epub/75813/pg75813.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg78075",
+    "sha256": "79e17d6d273a517278c3426d67ec95351cbe374588f50f11efc40298d78da67b",
+    "url": "https://www.gutenberg.org/cache/epub/78075/pg78075.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg60189",
+    "sha256": "6cb1bc8c446c9a6ade68fb6271b2a36d7750a5239346b2a41b5f01ebccd41203",
+    "url": "https://www.gutenberg.org/cache/epub/60189/pg60189.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc8949",
+    "sha256": "f1164a5b31a39350ad46abe29b83575eb933ca6c45366989c118b6b1058a214a",
+    "url": "https://www.rfc-editor.org/rfc/rfc8949.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg65238",
+    "sha256": "9c471327b71e137bdb9fd93a25adcd02c3c5f4383ea20f1dbf82b4056c2ca392",
+    "url": "https://www.gutenberg.org/cache/epub/65238/pg65238.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg59489",
+    "sha256": "93370edc94055ae78f6655da0a65d3f3f688da04927efc6526c34050ac118c5e",
+    "url": "https://www.gutenberg.org/cache/epub/59489/pg59489.txt"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean04",
+    "sha256": "e4a6a24599b5511a59492d863226a0144f6aed930ddfcfd4a060afc09bfd14e2",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Analysis/Normed/Group/Basic.lean"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg74209",
+    "sha256": "571cd60d0bae0fa06c88685687f717cda28228f18a23341006181f02d91e4fda",
+    "url": "https://www.gutenberg.org/cache/epub/74209/pg74209.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg64997",
+    "sha256": "d75ecc179139060ae14b0b1603511640fcbb43f88f07ceeb60035a6d5d54e3eb",
+    "url": "https://www.gutenberg.org/cache/epub/64997/pg64997.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "nd02",
+    "sha256": "5d2051cf996c76667da25206bdda862209da8f323e992c787816ca358b182750",
+    "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.2/numpy/linalg/_linalg.py"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go11",
+    "sha256": "1d96092c28628c6abdc08c922f4db49149683bfc9beb3bb61ac9d9b9b638bbdf",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/go/types/check.go"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9110",
+    "sha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "sp03",
+    "sha256": "8448c3515de31934b12ae1c1da817c40065712ef9ca8cd3c84fcea6d358b3346",
+    "url": "https://raw.githubusercontent.com/scipy/scipy/v1.16.1/scipy/special/_basic.py"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg66535",
+    "sha256": "01da394a73d79ccceb7cf7beac22a0736af9e2fef1694717b46a0d5e30e9204e",
+    "url": "https://www.gutenberg.org/cache/epub/66535/pg66535.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg72265",
+    "sha256": "a3fa38d36476bb81d08cc17dcadb7f49f342594efc79e4c3b498b5931dcf5d7f",
+    "url": "https://www.gutenberg.org/cache/epub/72265/pg72265.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc01",
+    "sha256": "b9397b1c58f6429108a543223a90402793776ea6fd512c0cf5b7be47ec8e2b48",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/reference/expressions.rst"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg60960",
+    "sha256": "ff37dfd16d697c461e128f862fc4a8a283d5e2bf49d52de7e7951773d47b2927",
+    "url": "https://www.gutenberg.org/cache/epub/60960/pg60960.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg67711",
+    "sha256": "7be3a5708ef3355bb0d63188f46f1ab916480ff8cbfb9db13dd487c5d7812221",
+    "url": "https://www.gutenberg.org/cache/epub/67711/pg67711.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "mpl01",
+    "sha256": "0b0054161e1f225245e0a9bcd1aa45787f6c3d5062fb738f4ce9f1a8abde6794",
+    "url": "https://raw.githubusercontent.com/matplotlib/matplotlib/v3.10.5/lib/matplotlib/axes/_axes.py"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc02",
+    "sha256": "69582481938d49183664bd49769b336aa138f7ee8790a6a6089c99b229d62902",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/itertools.rst"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean20",
+    "sha256": "4b9e49f19f85129ad4717f57c3cea9c35ba841fc18370e0e19865d751270bbe5",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/LinearAlgebra/Basis/Defs.lean"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg78946",
+    "sha256": "64a21c479af1efe49eda48b363e26ce8d8fe7d57054f06ab3a397ea7aaa0592f",
+    "url": "https://www.gutenberg.org/cache/epub/78946/pg78946.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg65707",
+    "sha256": "b13df64ed9a09d25f2cfd0d7ec5f5857cdc82d9e52806746e50605a4d310c557",
+    "url": "https://www.gutenberg.org/cache/epub/65707/pg65707.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg79803",
+    "sha256": "91a266bf3994a47535e9d95f822558c62e6ab390cc52a0db05e27b795e1ab581",
+    "url": "https://www.gutenberg.org/cache/epub/79803/pg79803.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go02",
+    "sha256": "50f53c45b639c12f8c01fb7ecb8937d4dd3d02c02d3cc25b85afa778da2a1198",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/fmt/print.go"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc08",
+    "sha256": "a071ff2219887d41c480df9902663d2375e8b125a5453dfc93d894fbb08974ff",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/multiprocessing.rst"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg60510",
+    "sha256": "7a8f300ff6d4ed5bfdee3e967888938969df2281e5de8b106e16e24d76f4a902",
+    "url": "https://www.gutenberg.org/cache/epub/60510/pg60510.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9530",
+    "sha256": "544dbb7d9afceafa8c9931d9924ca6cff2b4807274166d7ed2483342ef2cdd6a",
+    "url": "https://www.rfc-editor.org/rfc/rfc9530.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc7946",
+    "sha256": "cb52f07b9cc6c841750d75850988fe8f32c7b7f0e1f7420f2069d5b5ded124f8",
+    "url": "https://www.rfc-editor.org/rfc/rfc7946.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg71250",
+    "sha256": "46d48a17f8214fff744043494a222d3d9a8d32d1eb16b3185886efa9e6a6df62",
+    "url": "https://www.gutenberg.org/cache/epub/71250/pg71250.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc15",
+    "sha256": "9b243c8ba9bf1d6af953550d228c4df4daec0af5584659d026111a4167a2534b",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/pathlib.rst"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc8493",
+    "sha256": "4964147d2e6e16442d4a6dbfbe68178a8f33c3e791c06d68a8b33f51ad821537",
+    "url": "https://www.rfc-editor.org/rfc/rfc8493.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg63285",
+    "sha256": "a49c145993ad3b9473ae3da37494b3713f99960d17fa284b5aeaa636a0bf0f45",
+    "url": "https://www.gutenberg.org/cache/epub/63285/pg63285.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg76758",
+    "sha256": "7d45392bd92920f72b179126e2cf156c15f790cc1dc6296f521ae908ea5f4d75",
+    "url": "https://www.gutenberg.org/cache/epub/76758/pg76758.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg74629",
+    "sha256": "507ee60cf8ba7263a609c8450d5b8ad77c262392591fa2602a92a7bde424e3c5",
+    "url": "https://www.gutenberg.org/cache/epub/74629/pg74629.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg71473",
+    "sha256": "e3ef4d00a0aab3297453649ffa70f8ad84a0db4013828fe0e03ef026a4fe0e79",
+    "url": "https://www.gutenberg.org/cache/epub/71473/pg71473.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg72618",
+    "sha256": "55c9c8ef7c3503d4921abadf4679c33820b6a4fbc9306d0becca59a9ce963e85",
+    "url": "https://www.gutenberg.org/cache/epub/72618/pg72618.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg66339",
+    "sha256": "d4a2625b852981d6797d2d7ce5d9d54333e66a530780e42c7081ed00479f70e3",
+    "url": "https://www.gutenberg.org/cache/epub/66339/pg66339.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv11",
+    "sha256": "fb4afb3e075d67d47010330581ddd4290a0121778780963ae297e40e22395f9d",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/video/src/lkpyramid.cpp"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg66866",
+    "sha256": "f908024300c99157534c461de12b63230ceed3f424fb73424f56302e4079bb68",
+    "url": "https://www.gutenberg.org/cache/epub/66866/pg66866.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "pd02",
+    "sha256": "7e8e5557bf6a2fdb6b6da1baf8b6e3185a3c03f66b29316e4b2787f14e09f64d",
+    "url": "https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.2/pandas/core/frame.py"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg60884",
+    "sha256": "267392dbf917465bb78b3e94edd1bf8206d7af96c70869c943e4d583816cade0",
+    "url": "https://www.gutenberg.org/cache/epub/60884/pg60884.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "pd03",
+    "sha256": "c8fe3104076b79a7299a629a9a1ef0e8ee024e5d0d439cf45154ae03b2d2b347",
+    "url": "https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.2/pandas/io/parsers/readers.py"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "nd01",
+    "sha256": "0191b2376f44730e0b46e5354cd51c3c2edc5473bdc9ee1b27d15023b9ff1b07",
+    "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.2/numpy/lib/_function_base_impl.py"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg77505",
+    "sha256": "ddfc6c1cb5a491e52712a86ab0d6e4032cdc2d3e5ebbf9e9aa2296ac2a96c0cb",
+    "url": "https://www.gutenberg.org/cache/epub/77505/pg77505.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go17",
+    "sha256": "f6e97084ce561f92ae7658b34f16d797aa46c65325b2ae9cd931d0f2434993c1",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/image/png/reader.go"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg62691",
+    "sha256": "f968737a6186ef6bfa8b459c1e5ba388f354fc02c3d32f5127c8ba55c3b7fe67",
+    "url": "https://www.gutenberg.org/cache/epub/62691/pg62691.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg63435",
+    "sha256": "cfdd2d99e4059d4fca6f24a30ff0955f8529d63e60a2a15d8d371371cf16e8c8",
+    "url": "https://www.gutenberg.org/cache/epub/63435/pg63435.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg65165",
+    "sha256": "4ac2bd50b06828777087ba88ec09ec52ded13ce3e632035d93870c832ecf8f08",
+    "url": "https://www.gutenberg.org/cache/epub/65165/pg65165.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py01",
+    "sha256": "5ea9a796353544bea0d706153516f04ef3d92be305d15a73238403837d77e34c",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/ast.py"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean09",
+    "sha256": "c63925131234030ceb84edd941a1df26e68767099380ad9c2953c0bdc46bc66b",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/List/Basic.lean"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean11",
+    "sha256": "07126bc736dabc47dd9a2272da2dc654074a0dcdc73acbdfb708fc3328b9160a",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg74154",
+    "sha256": "ad3f15abfc126cb928a412a76b5e00b70a3755e39e4a9b14496e18544705d823",
+    "url": "https://www.gutenberg.org/cache/epub/74154/pg74154.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch07",
+    "sha256": "2e7bf9df71bef201db128b6287c9d8b89bad4e7f8aa839d224e9c42141bb4e09",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/eslintrc.json"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg76304",
+    "sha256": "65d78f3d5d03fdebd96c7683212877d9406e37712e4f16109f94a5ea96c0285e",
+    "url": "https://www.gutenberg.org/cache/epub/76304/pg76304.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py08",
+    "sha256": "4da82de99528dd2877948632988fc85094b488540baed6e731367e570a6d9fc4",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/textwrap.py"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg66477",
+    "sha256": "f990342c6927cd067e864d3448f6efd9d84af617c2ac97941877d519c39b81da",
+    "url": "https://www.gutenberg.org/cache/epub/66477/pg66477.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv12",
+    "sha256": "774c219cb79ac9b69ed573981164781691e80a304c05a41ae7e78c3628ff5f04",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/photo/src/denoising.cpp"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg60304",
+    "sha256": "427805e732690710d542bb166947bcd486d26027841f709bf850bf3ba17bd06f",
+    "url": "https://www.gutenberg.org/cache/epub/60304/pg60304.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg73613",
+    "sha256": "a559106d3b6d975b6bb93ab6f1e84c21b688a47392ea7668e33c27cd058e430a",
+    "url": "https://www.gutenberg.org/cache/epub/73613/pg73613.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg79865",
+    "sha256": "7accbec286be40c7cb19ec77164fcaf41229506b2952d40833f22b4d7e4211b3",
+    "url": "https://www.gutenberg.org/cache/epub/79865/pg79865.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py17",
+    "sha256": "f58ac9cdf3ad80dcc4d445471192397e63374d7100f5ed790d6593a076097e82",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/enum.py"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg75185",
+    "sha256": "3b9ee1349e49707d579c76412e051092e08aee63a7757b1ef587af999c7eeccb",
+    "url": "https://www.gutenberg.org/cache/epub/75185/pg75185.txt"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg65747",
+    "sha256": "b9d6c38e68ee1a0dac0cc0c69c337d3441e3c5e1a198f1e5890ebb895e08c0c8",
+    "url": "https://www.gutenberg.org/cache/epub/65747/pg65747.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc16",
+    "sha256": "0aa8b4dc7bd711fd80fbbe7b287a392f6dc77d754bed9aa51ae380ac8312fb57",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/tutorial/inputoutput.rst"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg74844",
+    "sha256": "a08851c797f4998d355a3930a1648b29781fc081bf98ad7e6fac63eca4ff16f4",
+    "url": "https://www.gutenberg.org/cache/epub/74844/pg74844.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "pd01",
+    "sha256": "5a224d513c50cb040f9741543f2bb2fac4e1b022b84040030ceab00e63927c2a",
+    "url": "https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.2/pandas/core/reshape/merge.py"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv04",
+    "sha256": "89db2e4de92e1d03890f3e7fe517f895a36514f355da097b2c8e4c55fc1847e4",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/imgproc/src/resize.cpp"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg68515",
+    "sha256": "8f0347372d88fb68130f41d3faf0b9b4c7e5181e2d3094e1e7691cfa862829ab",
+    "url": "https://www.gutenberg.org/cache/epub/68515/pg68515.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py06",
+    "sha256": "071c962f9000d42c565b92bae4063e1b7f615ae2db4f574e7c682c41f99c5146",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/calendar.py"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg61407",
+    "sha256": "7960930fa12fe96c1b2c13f5c5f76de2017d91199351b79229de90db94c81d61",
+    "url": "https://www.gutenberg.org/cache/epub/61407/pg61407.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go06",
+    "sha256": "185c9459a6037672a3175201193c656ddc4dc23cefbe6c64dc455c5a286f8bbd",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/go/parser/parser.go"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py15",
+    "sha256": "b7b20c5180b6be1dd5f17f3f5be5f1a77540802f360ccea8ebf4ecc35ce8a0b5",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/typing.py"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean13",
+    "sha256": "c9281dce5e3acc0e405c840ef2f4acefa236506456b9b960bacdbbe27209a14b",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/CategoryTheory/Category/Basic.lean"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg78040",
+    "sha256": "5cd7b806b9ee07d837959fae4157c9d8d0c2aa0603caf2f8ec72e4724dd9b399",
+    "url": "https://www.gutenberg.org/cache/epub/78040/pg78040.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg67933",
+    "sha256": "336deabdb70ad9a59ae5f221f986852d04b4a16fd4a4de256a2472f4695a135e",
+    "url": "https://www.gutenberg.org/cache/epub/67933/pg67933.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg67524",
+    "sha256": "815c7d2295bf51735276d29d980f7c12d4764a7578fbf5024bd8216d3aa45a0d",
+    "url": "https://www.gutenberg.org/cache/epub/67524/pg67524.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg60930",
+    "sha256": "bd46dacaa2732370e4dc31874a25e16d9cc415da29b8b76e216c2ff94c9cf7b1",
+    "url": "https://www.gutenberg.org/cache/epub/60930/pg60930.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg78617",
+    "sha256": "5cb8467b50c5fe9056f888e7d1c40d1cb3c0b7c6622dec5200eec747f837ca83",
+    "url": "https://www.gutenberg.org/cache/epub/78617/pg78617.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg72055",
+    "sha256": "58c78444f8cd54737e5ff4376576e7ff8b11dda00191cd5da299f1ce01ff34e8",
+    "url": "https://www.gutenberg.org/cache/epub/72055/pg72055.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg75974",
+    "sha256": "846dcad0e164ea8052325dc08caf2767e05629c985de4cbf3f377546a5e45ed4",
+    "url": "https://www.gutenberg.org/cache/epub/75974/pg75974.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg58713",
+    "sha256": "89ae2bff969be859319d72edc6cffc2b5a15869f7d80df869161b560937f9f55",
+    "url": "https://www.gutenberg.org/cache/epub/58713/pg58713.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc07",
+    "sha256": "36658fdf1148828c0def4b04baa920ed4bdbd4eb4349dc9a575e96578be41df9",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/reference/datamodel.rst"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc7950",
+    "sha256": "b71ae68e7aaff84a3321e1538a0cd788f549e4889ac375bf891f67cd8876908d",
+    "url": "https://www.rfc-editor.org/rfc/rfc7950.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py04",
+    "sha256": "0b807d4a62c4292ead5b64e1b455f98b0ba225667ff3ee74bd7e0b873620402d",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/pprint.py"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg78298",
+    "sha256": "6fcdeca15b6fc9c2f2839caa2c14d0b410e9b26fc02f084f68d7aba6d8fada60",
+    "url": "https://www.gutenberg.org/cache/epub/78298/pg78298.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py09",
+    "sha256": "2e28d93f26d11feb56973b220892a04ab8ed604d6199ddbb9a8e9e1e3bd460e6",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/configparser.py"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg65222",
+    "sha256": "506614addb04d32f5336d037d394ff7f0ad1c4b41bfaead3f88c7598dfb7d060",
+    "url": "https://www.gutenberg.org/cache/epub/65222/pg65222.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc03",
+    "sha256": "1228c4d365e18f384aacc6e482e8b328bffcc2ce571286cd1b462ac303f8aa94",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/howto/descriptor.rst"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc17",
+    "sha256": "ee0a2d663f5e585f1ffe25ab8ca3cb9bca7e52efa6afad69ba34b2d094d5a0af",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/subprocess.rst"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch02",
+    "sha256": "dc7058e3ec7d8bd25530d63120544f2b0b8331c0ca34db0ec0850fe8e8aa5560",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/github-workflow.json"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg72898",
+    "sha256": "cb7f1f1edf27ca5274399eaaf9bd5efc337718bd68bb251cdea71228b477e4c3",
+    "url": "https://www.gutenberg.org/cache/epub/72898/pg72898.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg64370",
+    "sha256": "f690d620674451bd813c64c4d020a03890e8c6046e606fb1a4497262c9632baf",
+    "url": "https://www.gutenberg.org/cache/epub/64370/pg64370.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv07",
+    "sha256": "f906fe35332bb6baa8180122e9bdc4ec724709861a187379d3980bcc374a7165",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/imgcodecs/src/loadsave.cpp"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg60811",
+    "sha256": "6db54a41db877be126e6513b8f7ae2540486a18f74717c8b8db6d8f9556d71b8",
+    "url": "https://www.gutenberg.org/cache/epub/60811/pg60811.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py18",
+    "sha256": "ab36f39f04e349020cdd13cf41b50905fc399150fb5e6a7cf73d69b22dd949cd",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/shutil.py"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch30",
+    "sha256": "c831c239db8dfd1f9532e87d3d37a2d3911b4629ddb996b4b8133a3dccaf75dc",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/pnpm-workspace.json"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg64400",
+    "sha256": "670f2be8969868e4c3da0fed4ffbd37c3a8aaa939f21b0bc2c81cd82b4df28e3",
+    "url": "https://www.gutenberg.org/cache/epub/64400/pg64400.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9535",
+    "sha256": "bfcb53387d47e3b807bdb695d0a3e136f0c515947289d9c67df354f12ae1fda5",
+    "url": "https://www.rfc-editor.org/rfc/rfc9535.txt"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg60816",
+    "sha256": "6b9bef5c13bce3360a034e2273cd2d8da7dafa3f5ee41cb528a74fdd5c670b15",
+    "url": "https://www.gutenberg.org/cache/epub/60816/pg60816.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg63576",
+    "sha256": "fff45bfb953cb7c36462a9a711be022a7b6b77274bf3a1a7d37b6ecf3bd52e17",
+    "url": "https://www.gutenberg.org/cache/epub/63576/pg63576.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "dc01",
+    "sha256": "49eb9a1e1de41315949f302f8e6221bb42acd6038977f7c0974e38596ec4cdf6",
+    "url": "https://raw.githubusercontent.com/compose-spec/compose-spec/master/schema/compose-spec.json"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg78623",
+    "sha256": "c8ed9e61c8512ac5f27c681e811f3f1086f5337c511af36656b291b661966c9d",
+    "url": "https://www.gutenberg.org/cache/epub/78623/pg78623.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc10",
+    "sha256": "5839d9afe80810af0950df1b4be0ae10b26e53d5b70b138cb7ee9cfcf982c757",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/functions.rst"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "nd04",
+    "sha256": "4ded11216c3c2721b6889263792886fedd5a84a00808376beffa65e06e90d587",
+    "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.2/numpy/ma/core.py"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9457",
+    "sha256": "f2b3db92fb0bf3489cb3841a0da0c0d88dff40797b64d40b6123085183886c7b",
+    "url": "https://www.rfc-editor.org/rfc/rfc9457.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py05",
+    "sha256": "3023ec949802c2e880a000775bfd1a6b70c21b5423881118141e3ec69d8e3336",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/statistics.py"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg77850",
+    "sha256": "39f90ee5619fb88c563a731edf1e666dfc26b7cd0e0daae90e7973879d4f643b",
+    "url": "https://www.gutenberg.org/cache/epub/77850/pg77850.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg69492",
+    "sha256": "79e57ca23fd31e1bfd377b3a28ea12f19a446a4fb881296aaaed8756e90bc559",
+    "url": "https://www.gutenberg.org/cache/epub/69492/pg69492.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg60320",
+    "sha256": "7628ad437a85030666774e4b6a650f79db35fa188822ecd8c50c9ea9eafccf0b",
+    "url": "https://www.gutenberg.org/cache/epub/60320/pg60320.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go10",
+    "sha256": "f9206d1dbec1d4022bd6ee092ca43a5f075e5057b398faed90fd6d5281c7d3f7",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/encoding/json/decode.go"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg77700",
+    "sha256": "cb793649afcb4d9f45f79292a0022a0a9c0791c55792e7a3d447560d777e6b47",
+    "url": "https://www.gutenberg.org/cache/epub/77700/pg77700.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg74855",
+    "sha256": "36998b8db5a1c4e4b9008dcdebbe89e66b6fbcd3b0a6bf3ebec4bfcf0ad07525",
+    "url": "https://www.gutenberg.org/cache/epub/74855/pg74855.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "mpl04",
+    "sha256": "72d9ce4ea80f3f87601c29929146b24162fd2a48f3592cd011900b71cf681330",
+    "url": "https://raw.githubusercontent.com/matplotlib/matplotlib/v3.10.5/lib/matplotlib/transforms.py"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg60617",
+    "sha256": "78210394f26c902bf64a6d69d5bee65ebf6788e20c0cd8ee08c477c49ea7cd66",
+    "url": "https://www.gutenberg.org/cache/epub/60617/pg60617.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg63577",
+    "sha256": "2c3d295e7ce37f6160464e3299562281c3994543aa6b58424e41dd4053a3ba84",
+    "url": "https://www.gutenberg.org/cache/epub/63577/pg63577.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg71191",
+    "sha256": "383735c37392f99ad8466bcda499fd7d0caba33797941c36dabbbb99f2aacd24",
+    "url": "https://www.gutenberg.org/cache/epub/71191/pg71191.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch06",
+    "sha256": "891027089ecaeaf235ba78fa6ec255542a49465e6cb71ffb92606a2d9edbc1ea",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/dependabot-2.0.json"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg69024",
+    "sha256": "338356c41149b46a50d540ee95449910cf3eca2b7825b4c996996dde1938ea3d",
+    "url": "https://www.gutenberg.org/cache/epub/69024/pg69024.txt"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean07",
+    "sha256": "ab8311931f86db4be8a9b488013ffe242a110892f1c5b12d4fb942445c50dc97",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/Finset/Card.lean"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py14",
+    "sha256": "79d5b29524d66ae5029d7f9b1759d818426d26b2768558fbcabc74b6e4fe2935",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/plistlib.py"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg72163",
+    "sha256": "3e2f9b9491e3fec88097e4092de41c3a021ebae03fed0c596f4582cb963f77d3",
+    "url": "https://www.gutenberg.org/cache/epub/72163/pg72163.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg72529",
+    "sha256": "36d43c37beef96d4548dfad10edc946dc6e76a7cbc20611238e9413ea78b8e0d",
+    "url": "https://www.gutenberg.org/cache/epub/72529/pg72529.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go04",
+    "sha256": "f1039eba161e42d9d76a3c8954cc2e2ab841ea26c6a5d762c8d6a0815e2e548b",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/io/io.go"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg75193",
+    "sha256": "352a3d5b3b7a21add000773a79281fff07779ebd91b03e3c3c49f8c68419f266",
+    "url": "https://www.gutenberg.org/cache/epub/75193/pg75193.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv06",
+    "sha256": "2486aa1c38227fb6f526d0bd1cc62136db5d73f0111cde67cb69b541ff99d6d6",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/core/src/parallel.cpp"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg67375",
+    "sha256": "8a76efaf64a7b964fb1aca4acc38b4c7222a4327619dc75351de5b75efd05102",
+    "url": "https://www.gutenberg.org/cache/epub/67375/pg67375.txt"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg58752",
+    "sha256": "1b993697f2ab986261249baeef6a7b73eb54443464694a5b54b4f0e61a5b676f",
+    "url": "https://www.gutenberg.org/cache/epub/58752/pg58752.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc14",
+    "sha256": "c7e0b2edf1b660d4690445f3ba41ddb4601df4dbaddcb999bc8df1e12bd507e0",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/re.rst"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg67198",
+    "sha256": "ebe5d46d4325218e584a673d2a636467c968ef26f1704cbf174d162ce60e8c72",
+    "url": "https://www.gutenberg.org/cache/epub/67198/pg67198.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go16",
+    "sha256": "4d6b77120a7e9b59c28b4639d5528b52be48347744c360f594e21982ce7a48c5",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/go/printer/nodes.go"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv16",
+    "sha256": "3c1feff159bb5c009602944a37a81b6a0a31dce0ef7e13e80a82918c6f107780",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/core/src/mathfuncs.cpp"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg66216",
+    "sha256": "94c5fd96bf1a4538a4eaa3e21322b755781e666a2f027ea007d85b878c02c695",
+    "url": "https://www.gutenberg.org/cache/epub/66216/pg66216.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch04",
+    "sha256": "460020e4ed28ad20b1ac335113ed186e1162aafff43d51e9cfbbdf15fb2d2ab9",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/appsettings.json"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "mpl02",
+    "sha256": "e4d0cf6d6aa488890fd45277b0b36a99ec368e43636b041fd86fc1a99346feee",
+    "url": "https://raw.githubusercontent.com/matplotlib/matplotlib/v3.10.5/lib/matplotlib/legend.py"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv14",
+    "sha256": "0c7a1f421faf1d79ba46cbe935f182f55da95976e94296a75c6a4444333cdc79",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/stitching/src/matchers.cpp"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg69344",
+    "sha256": "b269bbf2c820fe06d2f0534dab89b2ae2eb15d08a0baa08400da27e160cf4dd6",
+    "url": "https://www.gutenberg.org/cache/epub/69344/pg69344.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc18",
+    "sha256": "7fe89b15e1ab83d95fa4d2ef88e3f622fb15264262565c7548fe639c4e7758ba",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/typing.rst"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean21",
+    "sha256": "0500aa23c2748b8fd9fa1cf8f16bfc5acc8e132e9a0beb2220a6501839622cb3",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/Set/Basic.lean"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg70695",
+    "sha256": "0820c1ba08772e8183963e9d7051faad5662c9b67246fa504b32c48bc3ff58de",
+    "url": "https://www.gutenberg.org/cache/epub/70695/pg70695.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "sp01",
+    "sha256": "249d8c04cd780f14bc60150c363a8affb976fa3d425b2a8b87c6e63925c42b70",
+    "url": "https://raw.githubusercontent.com/scipy/scipy/v1.16.1/scipy/optimize/_optimize.py"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg70223",
+    "sha256": "3fc6c014e2d9c3e37f542794a1cd7e591f317af41014022d446507785c58d4db",
+    "url": "https://www.gutenberg.org/cache/epub/70223/pg70223.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg73885",
+    "sha256": "e24c0074510736ea199f96b3ffd379da71f25c377901c84fb73d741821f5e67e",
+    "url": "https://www.gutenberg.org/cache/epub/73885/pg73885.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9309",
+    "sha256": "f633915daaa15b943cae56545d333bcf3ba4d156599e4555499686d6699fb207",
+    "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc04",
+    "sha256": "bc9fc65ad959f756ad0a5ba72ab0f834deb201c3e8ea19e1a206f9bd4d05eb10",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/collections.rst"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "mpl03",
+    "sha256": "08d3cc974402c61af787758671ddbbd691385edbf8adaa515ae5121523494ae7",
+    "url": "https://raw.githubusercontent.com/matplotlib/matplotlib/v3.10.5/lib/matplotlib/figure.py"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv17",
+    "sha256": "a118e189edc968e693a7656180bb8522c2769e18116eb872747cad4c905edecf",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/highgui/src/window.cpp"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch11",
+    "sha256": "1454decbbe08094274844c1e683146ce5630d5f0f5d5fb5c0ac833b335d129dd",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/helmfile.json"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg65014",
+    "sha256": "ab22a0b0930c4b72e547c7bbf5748dc37ed904c536dfbf915bf66d79e7c5c98b",
+    "url": "https://www.gutenberg.org/cache/epub/65014/pg65014.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg79760",
+    "sha256": "3a2acde7301b40505fad01ec7522e693ea4f76229fa28449a1a02769cce0df67",
+    "url": "https://www.gutenberg.org/cache/epub/79760/pg79760.txt"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv15",
+    "sha256": "626be31541a64796660672c75d2b007a1e5492786eef6830e9d9e4371d6e0de3",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/imgproc/src/morph.dispatch.cpp"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg62561",
+    "sha256": "f73911c6d5c37abd910f0e69609000083e42ba0e8f64736a2f145b1f02537a2c",
+    "url": "https://www.gutenberg.org/cache/epub/62561/pg62561.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch15",
+    "sha256": "e090fca7c184d19acf5823b5e58a9a6c06f8eab447f8c754781dd00b0c8c6b6d",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/github-action.json"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go01",
+    "sha256": "d8b740736fac3533e9b93c71157a73f2892ee72a898dc70045abc5e5dc9ea6ba",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/math/big/int.go"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "sp02",
+    "sha256": "0c698b1a4e136e1906841889be76de352719ccb7679beea72685adf3786bcfeb",
+    "url": "https://raw.githubusercontent.com/scipy/scipy/v1.16.1/scipy/integrate/_ivp/ivp.py"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py13",
+    "sha256": "5e90cab683ae6ef36313a6c39bf623729ab68069b9697b3f6017da552e890900",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/functools.py"
+  },
+  {
+    "domain": "cpp",
+    "kind": "source",
+    "name": "cv09",
+    "sha256": "d5da59d74ff69d186d0ae75a48f6439a68bfdd0599846ae7316d41a8d46654c8",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/modules/calib3d/src/calibration.cpp"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9111",
+    "sha256": "aeb52adb3279d5f23dae34f68af11bd5cef0a0aff7ffcd014c9ca93c5302cf3e",
+    "url": "https://www.rfc-editor.org/rfc/rfc9111.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py07",
+    "sha256": "b24a348ff4c37e7db4f7e25edec94a83583ee9bd9a2f55c5df9f11b0c3237a51",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/pickle.py"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg64945",
+    "sha256": "cd6615144b3cefebde30d3e0aee97c35510e0f0cd2f58485e6ab4e5d641d9328",
+    "url": "https://www.gutenberg.org/cache/epub/64945/pg64945.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg58715",
+    "sha256": "fa2ffbe07fd6f838120e5539b26552682afa8f49547a60d927542bbdbc251a85",
+    "url": "https://www.gutenberg.org/cache/epub/58715/pg58715.txt"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg67867",
+    "sha256": "5dd566b6b73048dada247d69143a60341e69da995e0fd3d7d37e75828d603968",
+    "url": "https://www.gutenberg.org/cache/epub/67867/pg67867.txt"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean15",
+    "sha256": "91287eaab6eee2c1849a356a9b910fa38f63b2076b012b8bb9f6c07cea98ec35",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/Matrix/Basic.lean"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go14",
+    "sha256": "c821d029b622d474fa87c9df8f1e9471fd2298b6c6965c6db09130a58b80c5b7",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/regexp/syntax/parse.go"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go13",
+    "sha256": "aba359753fe5ef7b62b70ee544b3615469af43ae3443250f29c4635e4cf8f0b8",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/compress/flate/deflate.go"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc8089",
+    "sha256": "b5b3b7892f56ed371b5c53c625a4cde78cabf15276e4d7d9a22da184faf2fe26",
+    "url": "https://www.rfc-editor.org/rfc/rfc8089.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go08",
+    "sha256": "a6d638a2abd33a462d6e4d1d4c49c7d0681d8388b76ba26e5a29446a2d45415c",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/reflect/type.go"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg62359",
+    "sha256": "7af6df4028e72c88be35b3e34d3a5f3db9aa340198fbcebc15954e9eb80b1abe",
+    "url": "https://www.gutenberg.org/cache/epub/62359/pg62359.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go03",
+    "sha256": "045f8b7744d8c1898955a6eceeec9410bca59a186c472f358005cb50903bd631",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/os/file.go"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg59231",
+    "sha256": "6297ddea140b5bcd9ffeacf0bd9db64218440edf24e7524d54116647b7f188aa",
+    "url": "https://www.gutenberg.org/cache/epub/59231/pg59231.txt"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean02",
+    "sha256": "5fe7a3a3f0827d6f50ea422574316731b470631308fe5a5d4faf8a5f97b9d885",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Algebra/Group/Defs.lean"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg79066",
+    "sha256": "4c61cd69b7d5893441143e8854503799a6286ad681b1aca7218d128627cdf470",
+    "url": "https://www.gutenberg.org/cache/epub/79066/pg79066.txt"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean05",
+    "sha256": "864b9c262fee0ae5af6e6d67801300f3bcaf1cabcc898cb92b6ad4b51f7e08c4",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/MeasureTheory/Measure/MeasureSpace.lean"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc8621",
+    "sha256": "2d805f15d6cc3ac4d90dbdce69c81591deadfc35d2e2927f89fb45db0efecc31",
+    "url": "https://www.rfc-editor.org/rfc/rfc8621.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "nd03",
+    "sha256": "92e71acf00ae7e1e26370102c99c447abc6ca9afc6c50333d6462e65444323cb",
+    "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.2/numpy/lib/_npyio_impl.py"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg60284",
+    "sha256": "76670ab4416a20a0a493a47219b4065d3b4bb0f2c7b3544a15e3ef613206a293",
+    "url": "https://www.gutenberg.org/cache/epub/60284/pg60284.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch10",
+    "sha256": "5d6fed9733daa6feba52e53f4159288fb470ad526906456591e286ada2fdc61f",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/pyproject.json"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg66883",
+    "sha256": "3dc68b674ef2069371fe364b65441a214500607289c410b106c051a91e465505",
+    "url": "https://www.gutenberg.org/cache/epub/66883/pg66883.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py12",
+    "sha256": "dd95bf21e36fcb4cdbcb9085e38d4c871cbea8c00c7e261f23f6384b9a6e648d",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/inspect.py"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg79020",
+    "sha256": "f9b0c3d38ed045fcc3d551f81a2247f378b9593d3de08da48c7d7e16dd85fb04",
+    "url": "https://www.gutenberg.org/cache/epub/79020/pg79020.txt"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc11",
+    "sha256": "40bd987c256c89b45db77e84af8506c9f4c94eec6d6c7e0dd35ac598dd1e695c",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/tutorial/datastructures.rst"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg66917",
+    "sha256": "2f82c64d42ca5d5aa4040503374fe91d385e3fe5b50dbd8b1462f2c621e49bfa",
+    "url": "https://www.gutenberg.org/cache/epub/66917/pg66917.txt"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg59372",
+    "sha256": "41310438ec3b99024e7ac745da68f450f329eb4a3702e14c74c52b4385c35976",
+    "url": "https://www.gutenberg.org/cache/epub/59372/pg59372.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg75685",
+    "sha256": "3b37b37817a61bf56a51ac8bd75992499cd373c83070204e4cece49c846f805e",
+    "url": "https://www.gutenberg.org/cache/epub/75685/pg75685.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg72100",
+    "sha256": "f03ff5361eb857ce6b22c2a974edbd85dfa1f6a086cafe57a391be0c20f9b635",
+    "url": "https://www.gutenberg.org/cache/epub/72100/pg72100.txt"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py10",
+    "sha256": "7604e007804bef2693cb9705257a4ab18ab9b7a188fa3c1eb21a8a55f6ae1ddf",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/csv.py"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg67096",
+    "sha256": "4e5a6b15f15b06d65b7ee2e38cbde37e001ea90622c0ae1ef438f180ff0cf5ef",
+    "url": "https://www.gutenberg.org/cache/epub/67096/pg67096.txt"
+  },
+  {
+    "domain": "spanish",
+    "kind": "book",
+    "name": "pg67481",
+    "sha256": "294ab4dd0dda4fa8cc24757fcf839acc159cd5a7d7912519952ec51b3aeae790",
+    "url": "https://www.gutenberg.org/cache/epub/67481/pg67481.txt"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean10",
+    "sha256": "fb6f087927871143450ee098c3817b0d08f2b67aadd80bd59a96454f384e8559",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/Real/Basic.lean"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "geo01",
+    "sha256": "024b75aa2e21a799f17e9bfe668c9e284a391db2d8b73a75a09787dd7b350479",
+    "url": "https://raw.githubusercontent.com/johan/world.geo.json/master/countries/CAN.geo.json"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go15",
+    "sha256": "c8d9a1720134e2f42816f74a4925f2f062ee17694698cc9a6add5471e920bde4",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/strconv/atof.go"
+  },
+  {
+    "domain": "lean",
+    "kind": "source",
+    "name": "lean14",
+    "sha256": "108b1c794b0ecc5cca0ae69c51cc4267620823f46e60f57ce3516bba0c392d84",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Order/CompleteLattice/Basic.lean"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg62664",
+    "sha256": "387fee796a79fead26a6ce6b8ee25629c3e6ca63cad813263c1ede156de5d06d",
+    "url": "https://www.gutenberg.org/cache/epub/62664/pg62664.txt"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg65245",
+    "sha256": "0274da30fd437851c6e2dcd4a93a50d5f00a2b41d5219266f98617db2b8802b0",
+    "url": "https://www.gutenberg.org/cache/epub/65245/pg65245.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg76783",
+    "sha256": "c6f24de54f11f96cd458a30e5adec76cae1a11a09eba3aafd0b754e11832a7f2",
+    "url": "https://www.gutenberg.org/cache/epub/76783/pg76783.txt"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg69273",
+    "sha256": "98f3872c8a07bf2002f8c3e16bdc89ac3f6fb1b26acc8ace220f9aa22df22bf4",
+    "url": "https://www.gutenberg.org/cache/epub/69273/pg69273.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg72776",
+    "sha256": "a5f71abdf394def0b313605e5af3152d7dc7b90adfc16a90289c28c11f9af72a",
+    "url": "https://www.gutenberg.org/cache/epub/72776/pg72776.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg65138",
+    "sha256": "775e82d94efb06287807d7a1ae0ea63adcd1c181bdcab718c5d76035b6079c48",
+    "url": "https://www.gutenberg.org/cache/epub/65138/pg65138.txt"
+  },
+  {
+    "domain": "numerical",
+    "kind": "source",
+    "name": "pd04",
+    "sha256": "db4a13817670cd34037ea058ea0fc74fd0ac19dd5192e36d9eed1813eaed3b95",
+    "url": "https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.2/pandas/plotting/_matplotlib/core.py"
+  },
+  {
+    "domain": "python",
+    "kind": "source",
+    "name": "py03",
+    "sha256": "66b69c1a661f64298eb8f347a3f26a859e2a95ddc8abcf6bcb91c670439bc72a",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Lib/pathlib/__init__.py"
+  },
+  {
+    "domain": "technical-docs",
+    "kind": "source",
+    "name": "doc12",
+    "sha256": "01af79f446bff7cd18a466bf8abc1d6e0a6c6038c10b01a0ac5ce0cb96ce0959",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/asyncio-task.rst"
+  },
+  {
+    "domain": "french",
+    "kind": "book",
+    "name": "pg77272",
+    "sha256": "7e15a72feffafae81c089d37e48cb10ed921ed30279d70f087d18c39a5660731",
+    "url": "https://www.gutenberg.org/cache/epub/77272/pg77272.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go09",
+    "sha256": "ca4e45bab0d25500b340fb7800453b8e01c3c9ffd65bacbc0393d38c667aec52",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/bytes/bytes.go"
+  },
+  {
+    "domain": "arts",
+    "kind": "book",
+    "name": "pg69986",
+    "sha256": "d254bbff40f4965cc93b2282d619554004d4306cddbb8cbdd42c3ac8aacaff43",
+    "url": "https://www.gutenberg.org/cache/epub/69986/pg69986.txt"
+  },
+  {
+    "domain": "science",
+    "kind": "book",
+    "name": "pg62044",
+    "sha256": "9b31344c6283e1e3e65702dc70f401f82a35d29af637a1d63a01a26d85da8b8b",
+    "url": "https://www.gutenberg.org/cache/epub/62044/pg62044.txt"
+  },
+  {
+    "domain": "history",
+    "kind": "book",
+    "name": "pg69121",
+    "sha256": "cf1ad00e4397d3d225b9d932751a1aeb33dac8782489cdc6ec233a8cd9f35163",
+    "url": "https://www.gutenberg.org/cache/epub/69121/pg69121.txt"
+  },
+  {
+    "domain": "society",
+    "kind": "book",
+    "name": "pg59792",
+    "sha256": "8566dfd8643b6fea046ea7a431273d5f02d74bcb5c89be12dabcd75016c349aa",
+    "url": "https://www.gutenberg.org/cache/epub/59792/pg59792.txt"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch01",
+    "sha256": "f856946df4e5363a5f204a562c4af7f65645443396d5093c40d83fa3c6ca7ea4",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/tsconfig.json"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go05",
+    "sha256": "6c158a68bc4ffa3f4777acfcef23fb7dedbadddbe2431a7df103ec18d9e558eb",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/time/time.go"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg61098",
+    "sha256": "908ee37954e1029fc4bffe35b0bd62809f37cfd24ad499c6b17ebcb3991b7c5b",
+    "url": "https://www.gutenberg.org/cache/epub/61098/pg61098.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc8878",
+    "sha256": "8ee6be03534113f5689cda75b9539a02e0704a2506d420814223e506420aeea4",
+    "url": "https://www.rfc-editor.org/rfc/rfc8878.txt"
+  },
+  {
+    "domain": "standards",
+    "kind": "rfc",
+    "name": "rfc9557",
+    "sha256": "87fa632cd75d13aa441859da635ed6618f66d203fe71a30fa85afedbeb149e85",
+    "url": "https://www.rfc-editor.org/rfc/rfc9557.txt"
+  },
+  {
+    "domain": "german",
+    "kind": "book",
+    "name": "pg76197",
+    "sha256": "db86d2739136dd045fcef0c5e8fded3445987b15f6beff8342e87559ea619da7",
+    "url": "https://www.gutenberg.org/cache/epub/76197/pg76197.txt"
+  },
+  {
+    "domain": "fiction",
+    "kind": "book",
+    "name": "pg76513",
+    "sha256": "04de8b617502086e04b67767ec166a1941cfa405dcdff3814509f428dd96dfa2",
+    "url": "https://www.gutenberg.org/cache/epub/76513/pg76513.txt"
+  },
+  {
+    "domain": "go",
+    "kind": "source",
+    "name": "go07",
+    "sha256": "4d67edf780c8243047936c9a42d80af9bdb2d5fb6ad4b4d1dce5424897d35f56",
+    "url": "https://raw.githubusercontent.com/golang/go/go1.24.2/src/text/template/parse/parse.go"
+  },
+  {
+    "domain": "json",
+    "kind": "source",
+    "name": "sch23",
+    "sha256": "d3814c6203396fb1251f517fa33d1427f7468e25e639b270f692800b51b51cfb",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/kustomization.json"
+  }
+]

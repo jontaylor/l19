@@ -30,6 +30,9 @@ def canonical(obj):
 
 
 def inputs(suite):
+    if suite == "full":
+        yield from json.loads(SOURCES.with_name("full-sources.json").read_text())
+        return
     for doc in json.loads(SOURCES.read_text()):
         category = {"development": "smoke", "long": "long"}.get(doc["domain"], "panel")
         if category == (suite if suite in ("smoke", "panel") else "long"):
@@ -39,6 +42,11 @@ def inputs(suite):
 def positions(name, suite):
     if suite == "smoke":
         return [1, 2, 4, 8, 16, 32, 64, 128]
+    if suite == "full":
+        return [
+            16 * i + 1 + int(sha(f"l19-1214-full-1/{name}/{i}".encode()), 16) % 16
+            for i in range(256)
+        ]
     # Nested positions. Each successive long run rechecks the shared prefix.
     result = []
     start = 0
@@ -69,6 +77,7 @@ def prepare(root, tok, suite):
     out = root / suite
     out.mkdir(exist_ok=True)
     docs = []
+    length = 4096 if suite == "full" else LENGTHS[suite]
     for spec in inputs(suite):
         name = spec["name"]
         src = text_dir / name
@@ -91,9 +100,15 @@ def prepare(root, tok, suite):
             text = text[header.end() :]
         # Encode once, then cut at token boundaries. Skip front matter on books.
         skip = 4096 if spec["kind"] == "book" else 0
-        body = tokenizer.encode(text.lstrip(), add_special_tokens=False).ids
-        ids = [0] + body[skip : skip + LENGTHS[suite]]
-        if len(ids) != LENGTHS[suite] + 1:
+        text = text.lstrip()
+        if suite == "full":
+            if spec["kind"] == "book":
+                text = text.split("*** END OF")[0]
+            skip = {"book": 4096, "rfc": 1024}.get(spec["kind"], 256)
+            text = text[:100000]
+        body = tokenizer.encode(text, add_special_tokens=False).ids
+        ids = [0] + body[skip : skip + length]
+        if len(ids) != length + 1:
             raise ValueError(f"{name} has only {len(body) - skip} usable tokens")
         doc = {**spec, "ids": ids, "positions": positions(name, suite)}
         docs.append(doc)
@@ -131,7 +146,11 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("root", type=Path)
     p.add_argument("tokenizer", type=Path)
-    p.add_argument("suite", choices=[*LENGTHS, "all"])
+    p.add_argument(
+        "suite",
+        choices=[*LENGTHS, "all", "full"],
+        help="full is a separate, opt-in comparison",
+    )
     args = p.parse_args()
     for s in LENGTHS if args.suite == "all" else [args.suite]:
         prepare(args.root, args.tokenizer, s)
