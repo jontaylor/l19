@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "l19"
+version = "0.1.0"
+description = "Calibration-free trellis compression of DeepSeek-V4.1-Flash-1214 routed experts"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+readme = "README.md"
+
+[project.scripts]
+l19 = "l19.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["l19"]
+
+[tool.setuptools.package-data]
+l19 = ["native/*.cpp", "native/*.hpp", "native/*.cu", "native/lut.bin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
