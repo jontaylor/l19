@@ -12,7 +12,22 @@ Standard EXL3 loaders cannot read these records. This repository builds the
 expert portion of a checkpoint. The remaining tensors, tokenizer, Engram
 tables and model runtime are separate.
 
-## First result
+## Numerical fidelity
+
+In the [256-document comparison](docs/full-panel.md), L19S preserved the
+original model's next-token distribution more closely than Mia EXL3 v3
+2.9 bpw on **244 of 256 documents**. At 65,536 matched positions the
+mean full-vocabulary KL divergence from the original was **0.016021 nats**
+for L19S and **0.031816** for Mia. The direction held in all 16 category
+averages. This comparison includes differences in bit allocation,
+non-expert weights and runtimes. It measures numerical fidelity to the
+released checkpoint. It does not establish a difference in task success.
+
+The [earlier 24-document pilot](docs/fidelity.md) used separate inputs.
+Its four Python files favoured Mia on average. The larger comparison
+favoured L19S on 12 of 16 new CPython files and on their mean.
+
+## Expert reconstruction
 
 On a fixed sample of 30 complete matrices, L19 had lower weight reconstruction
 error than the published PixelML 3 bpw checkpoint in all 30. Both were measured
@@ -28,11 +43,6 @@ Language quality, coding success and inference speed require separate tests.
 See [inputs, raw results and reproduction](docs/comparison.md).
 
 The [Mia comparison](docs/comparison.md#mia-29-bpw) uses the same ten experts.
-In the [full-vocabulary comparison](docs/fidelity.md), L19S had lower
-mean KL divergence from the original on 21 of 24 public documents.
-Across 768 positions the means were 0.01299 nats for L19S and 0.03320
-for Mia. Mia had the lower mean on the four Python files. This measures
-how closely the two packages preserve next-token probabilities.
 
 ## Try it
 

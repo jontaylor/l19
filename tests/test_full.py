@@ -4,7 +4,8 @@ from collections import Counter
 import numpy as np
 import pytest
 
-from benchmarks.corpus import SOURCES, inputs, positions
+from benchmarks.corpus import MODELS, PINS, SOURCES, inputs, positions
+from benchmarks.fidelity import METRICS, paired, stats
 from benchmarks.full import join_rows, summarise
 
 
@@ -85,3 +86,37 @@ def test_incomplete_pair():
     for rows in ([], [b, b]):
         with pytest.raises(ValueError):
             list(join_rows([doc], [a], rows))
+
+
+def test_full_report_from_document_means():
+    report = json.loads(SOURCES.with_name("full-numerical.json").read_text())
+    docs = list(inputs("full"))
+    names = [doc["name"] for doc in docs]
+    domains = [doc["domain"] for doc in docs]
+    assert report["plan"] == PINS["full"] and report["models"] == MODELS
+    assert report["documents"] == len(docs) == 256
+    assert report["overall"]["positions"] == 65536
+    assert set(report["by_document"]) == set(names)
+    means = {}
+    for arm in ("l19", "mia"):
+        rows = [report["by_document"][name][arm] for name in names]
+        means[arm] = np.array([[row[k] for k in METRICS] for row in rows])
+        assert stats(means[arm]) == pytest.approx(report["overall"][arm])
+        for domain in set(domains):
+            subset = means[arm][np.asarray(domains) == domain]
+            assert stats(subset) == pytest.approx(report["by_domain"][domain][arm])
+        for key in ("by_prefix_tokens", "by_reference_nll"):
+            parts = list(report[key].values())
+            counts = [part["positions"] for part in parts]
+            assert sum(counts) == 65536
+            for m in METRICS:
+                pooled = np.average([part[arm][m] for part in parts], weights=counts)
+                assert pooled == pytest.approx(report["overall"][arm][m])
+
+    diff = means["l19"] - means["mia"]
+    assert (diff[:, 0] < 0).sum() == report["l19_lower_kl"]
+    assert (diff[:, 0] > 0).sum() == report["mia_lower_kl"]
+    assert np.median(diff[:, 0]) == pytest.approx(report["median_paired_kl_nats"])
+    for key, values in paired(diff, domains).items():
+        for metric, value in values.items():
+            np.testing.assert_allclose(value, report["paired"][key][metric])

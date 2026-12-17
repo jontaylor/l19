@@ -1,5 +1,9 @@
 # How much does quantisation change the next token?
 
+See the [256-document follow-up](full-panel.md) for the main result.
+The 24 documents below informed its design and are excluded from its
+estimates.
+
 Measure the distance from the released DeepSeek V4.1 Flash 1214 checkpoint
 on identical public text. Each model reads the same token IDs, with its own
 routing and hidden states. Compare the complete distributions before
