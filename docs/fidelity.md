@@ -15,19 +15,26 @@ prefixes. See [measurements and digests](../benchmarks/smoke.json).
 | --- | ---: | ---: | ---: | ---: |
 | Fresh process, original | 0 | 8/8 | 40/40 | 0 |
 | L19S | 0.00115121 | 8/8 | 36/40 | +0.00018694 |
-| Mia EXL3 v3 | Unrun | — | — | — |
+| Mia EXL3 v3, first forward only | 0.00231945 | 8/8 | 33/40 | +0.01360234 |
 
-Both original runs produced identical bytes. For all three runs a
-separate session prefill reproduced every logit of the final row exactly.
-A scalar calculation using full sorting agreed with the vectorised scorer
-to within 5e-16 on the five per-position measurements. L19S used its own
-reader in all 40 layers. Mia needs a compatible native 40-word reader.
-The [isolated matrix results](comparison.md#mia-29-bpw) use a NumPy decoder.
+Both original runs produced identical bytes. For those runs and L19S,
+a separate session prefill reproduced every logit of the final row
+exactly. L19S used its own reader in all 40 layers.
 
-The smoke test detects wiring errors. These eight positions include BOS
-and predictable header text. They give no reliable estimate of average
-model quality. The comparison includes differences in runtime arithmetic
-between the original MXFP4 and L19S paths. A whole-package Mia comparison
+Mia's native DGPP reader handled both 40-word and 48-word expert tiles.
+We stopped after both ranks wrote all eight rows to avoid another full
+read of the weights. The separately saved final row came from that same
+forward. Mia's independent session check and repeat remain unmeasured.
+Reassembling the two vocabulary slices produced identical bytes to the
+first assembly. A scalar calculation with full sorting reproduced all
+five per-position measurements within 5e-16.
+
+The smoke test checks the capture path. The two-token prefix alone
+accounts for 85.4% of the sum of the eight signed KL differences.
+These positions include BOS and predictable header text. They give no
+reliable estimate of average model quality. The comparison includes
+differences in runtime arithmetic between the original MXFP4 and L19S
+paths. A whole-package Mia comparison
 also changes non-expert matrices. No causal claim about calibration follows.
 
 ## Fixed inputs
@@ -84,7 +91,7 @@ Save selected rows as raw little-endian float32, with all 129,280 columns
 in token ID order. An HTTP top-k response discards probability mass.
 Use a fresh original process to measure repeat variability.
 
-For the smoke run, the DGPP test executable calls `model.forward(ids,false)`,
+For a complete smoke run, the DGPP test executable calls `model.forward(ids,false)`,
 closes the sequence, then uses `session_prefill` on the same IDs.
 Rank 0 supplies columns 0 through 64,639 and rank 1 supplies the remainder.
 Each rank writes its selected rows, a separate final row and stdout with
@@ -92,6 +99,9 @@ the actual IDs, positions, two `slice BEGIN WIDTH FLOAT_COUNT` lines and
 `DONE`. Pass the two rank outputs and a receipt containing the actual
 `arm`, `checkpoint`, `runtime`, `settings` and unique `run_id` to the importer.
 The external DGPP executable and weights are separate from this repository.
+The importer requires both passes. For the partial Mia record we used
+the two completed first-pass slices directly. The receipt records the
+missing checks. Never substitute a copy of the first pass for the second.
 
 ```sh
 python -m benchmarks.import_tp .cache/fidelity/smoke receipt.json \

@@ -52,8 +52,8 @@ The 16-bit window at zero-based position i ends just before bit
 `floor(5*(i+1)/2)` in the 640-bit ring. See the
 [EXL3 format reference](https://github.com/turboderp-org/exllamav3/blob/01194eba7a506a160ec9e05c8e172f2361a0b519/tests/testlib/trellis.py).
 Direct unpacking matched 491,520 sampled codebook values across all
-30 matrices. This host check covers weight reconstruction. DGPP needs
-its own implementation to run the [model comparison](fidelity.md).
+30 matrices. This host check covers weight reconstruction. The
+[model comparison](fidelity.md) uses a separate native DGPP reader.
 
 To reproduce with the same original weights and L19S build used below,
 
