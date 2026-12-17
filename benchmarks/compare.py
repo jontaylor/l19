@@ -46,7 +46,7 @@ def read_packet(root, rank, l, e):
         return f.read(SIZE)
 
 
-def rows(source, pixel, packets):
+def rows(source, other_source, packets, model="pixel"):
     rng = np.random.default_rng(1214)
     inputs = rng.standard_normal((128, 5120))
     for l, e in PANEL:
@@ -56,7 +56,8 @@ def rows(source, pixel, packets):
         ours = {k: v / 2048 for k, v in join(halves).items()}
         other = {}
         for role in ROLES:
-            other[role], size = matrix(pixel, l, e, role)
+            width = 40 if model == "mia" and 18 <= l <= 25 else 48
+            other[role], size = matrix(other_source, l, e, role, width)
             x = original[role]
             energy, ours_sse = score(x, ours[role])
             _, other_sse = score(x, other[role])
@@ -67,7 +68,8 @@ def rows(source, pixel, packets):
         yield [l, e, "probe", reference.size, energy, ours_sse, other_sse, "", ""]
 
 
-def run(source, pixel, packets, output):
+def run(source, other_source, packets, output, model="pixel"):
+    label = {"pixel": "PixelML", "mia": "Mia"}[model]
     with output.open("w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow(
@@ -78,12 +80,12 @@ def run(source, pixel, packets, output):
                 "count",
                 "source_sq",
                 "l19_sse",
-                "pixel_sse",
+                f"{model}_sse",
                 "l19_bytes",
-                "pixel_bytes",
+                f"{model}_bytes",
             ]
         )
-        data = list(rows(source, pixel, packets))
+        data = list(rows(source, other_source, packets, model))
         writer.writerows(data)
     for group in ("weights", *ROLES, "probe"):
         sample = [
@@ -93,15 +95,22 @@ def run(source, pixel, packets, output):
         wins = sum(r[5] < r[6] for r in sample)
         print(
             group,
-            f"L19 {np.sqrt(a / x):.6%}  PixelML {np.sqrt(b / x):.6%}  L19 lower {wins}/{len(sample)}",
+            f"L19 {np.sqrt(a / x):.6%}  {label} {np.sqrt(b / x):.6%}  L19 lower {wins}/{len(sample)}",
         )
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("official", type=Path)
-    parser.add_argument("pixel", type=Path)
+    parser.add_argument("candidate", type=Path)
+    parser.add_argument("--model", choices=["pixel", "mia"], default="pixel")
     parser.add_argument("packets", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    run(Source(args.official), Source(args.pixel), args.packets, args.output)
+    run(
+        Source(args.official),
+        Source(args.candidate),
+        args.packets,
+        args.output,
+        args.model,
+    )

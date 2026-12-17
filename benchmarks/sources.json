@@ -1,0 +1,198 @@
+[
+  {
+    "domain": "development",
+    "name": "8259",
+    "kind": "rfc",
+    "url": "https://www.rfc-editor.org/rfc/rfc8259.txt",
+    "sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7"
+  },
+  {
+    "domain": "fiction",
+    "name": "1342",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+    "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+  },
+  {
+    "domain": "fiction",
+    "name": "2701",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+    "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d"
+  },
+  {
+    "domain": "fiction",
+    "name": "84",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+    "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42"
+  },
+  {
+    "domain": "fiction",
+    "name": "1661",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+    "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0"
+  },
+  {
+    "domain": "science",
+    "name": "1228",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+    "sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9"
+  },
+  {
+    "domain": "science",
+    "name": "30155",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/30155/pg30155.txt",
+    "sha256": "86ed8156239455cbb6ed33e06097707d3ab7c40d46e9aa5ff32d3c3f94ef68fd"
+  },
+  {
+    "domain": "science",
+    "name": "14725",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/14725/pg14725.txt",
+    "sha256": "76d5c84a06d9d7cb4511b3a112645ea979333e0435a3d8b02448dc601998f8bf"
+  },
+  {
+    "domain": "science",
+    "name": "37729",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/37729/pg37729.txt",
+    "sha256": "6deb8f8ddbefd27d24697f5bff187b879058603964865e7d3b7b95d35b5c4bc1"
+  },
+  {
+    "domain": "multilingual",
+    "name": "17489",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/17489/pg17489.txt",
+    "sha256": "a5de514ba7b9f2e1790e7e259c4e8b7a35ae1d29e4bf9a5f8767039c58b80503"
+  },
+  {
+    "domain": "multilingual",
+    "name": "2229",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+    "sha256": "fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7"
+  },
+  {
+    "domain": "multilingual",
+    "name": "2000",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+    "sha256": "8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321"
+  },
+  {
+    "domain": "multilingual",
+    "name": "7207",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/7207/pg7207.txt",
+    "sha256": "769b6a856d768bc020cf47a49635620b52287f853ed8225128ee6e221932a4cf"
+  },
+  {
+    "domain": "code",
+    "name": "fractions",
+    "kind": "python",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.6/Lib/fractions.py",
+    "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0"
+  },
+  {
+    "domain": "code",
+    "name": "dataclasses",
+    "kind": "python",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.6/Lib/dataclasses.py",
+    "sha256": "690d02d50b2030869b3b030207ba78b23987145a9a5fcfeb26ac32039a41fda1"
+  },
+  {
+    "domain": "code",
+    "name": "difflib",
+    "kind": "python",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.6/Lib/difflib.py",
+    "sha256": "0c6afc23568d55b3e9ac914f9c5361e3033e778aa5b58d3cc82835fc5c638679"
+  },
+  {
+    "domain": "code",
+    "name": "argparse",
+    "kind": "python",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.6/Lib/argparse.py",
+    "sha256": "89f13650b7164aa7329ec24650384fa72cb138dac6996730b15812365dc581d0"
+  },
+  {
+    "domain": "formal-maths",
+    "name": "Analysis_Calculus_Deriv_Basic",
+    "kind": "lean",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+    "sha256": "c78a030b6988bff21f2f101b345f9fa53d59ef3465895b19f70e08ea292961bd"
+  },
+  {
+    "domain": "formal-maths",
+    "name": "LinearAlgebra_Dimension_Basic",
+    "kind": "lean",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/LinearAlgebra/Dimension/Basic.lean",
+    "sha256": "cd82c943b1eed0c6aab91167715789274eb0d7c0a595d5f7a2d65076b6777dff"
+  },
+  {
+    "domain": "formal-maths",
+    "name": "Order_Filter_Basic",
+    "kind": "lean",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Order/Filter/Basic.lean",
+    "sha256": "8972fd66d6b212876d91e66c6c10d883dd9d9105480e8afece2ccaa41dff1834"
+  },
+  {
+    "domain": "formal-maths",
+    "name": "Data_Nat_Choose_Basic",
+    "kind": "lean",
+    "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/v4.24.0/Mathlib/Data/Nat/Choose/Basic.lean",
+    "sha256": "84bdf722ab04e02ddc41a02273d85035e96a588f7ff0f8a96c32e792ca2e68bb"
+  },
+  {
+    "domain": "structured",
+    "name": "us-map",
+    "kind": "json",
+    "url": "https://raw.githubusercontent.com/PublicaMundi/MappingAPI/master/data/geojson/us-states.json",
+    "sha256": "6f23ed91fce2c25d57c01d83225342ba40258e9571c486c3999bd827c80d193b"
+  },
+  {
+    "domain": "structured",
+    "name": "elements",
+    "kind": "json",
+    "url": "https://raw.githubusercontent.com/Bowserinator/Periodic-Table-JSON/master/PeriodicTableJSON.json",
+    "sha256": "e34d5ea4c20c3fd5c51cef52360d1527e4fbdcaebc141f3b74f4dabd3d910638"
+  },
+  {
+    "domain": "structured",
+    "name": "emoji",
+    "kind": "json",
+    "url": "https://raw.githubusercontent.com/github/gemoji/master/db/emoji.json",
+    "sha256": "b174ae2aeb321b52f64adb9ff412f966a7f338839d780784dd15dcad702c2dd6"
+  },
+  {
+    "domain": "structured",
+    "name": "package",
+    "kind": "json",
+    "url": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/package.json",
+    "sha256": "71bc04c4b8ddbdaf9f35a46a3f8de2b3113919e76a5303529e79a8c0afa35451"
+  },
+  {
+    "domain": "long",
+    "name": "2600",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+    "sha256": "2d5bb2ad5f422765e714617e21fa31bbaf8958aa79682c86fca6660fcc5d1b2b"
+  },
+  {
+    "domain": "long",
+    "name": "1184",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/1184/pg1184.txt",
+    "sha256": "99245b8f3f6b637a3670d37305bb1ba52003f05797b6638571562999fd623f9c"
+  },
+  {
+    "domain": "long",
+    "name": "4300",
+    "kind": "book",
+    "url": "https://www.gutenberg.org/cache/epub/4300/pg4300.txt",
+    "sha256": "e03094626f9528cf3fc287a49d6edbdbf47cd40483cb13ceb301e74e15ebbf9e"
+  }
+]

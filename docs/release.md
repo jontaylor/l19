@@ -34,28 +34,13 @@ reader revisions, startup command, host memory and SSD footprint.
 
 ## Model-level comparison
 
-Use one unchanged base checkpoint and replace only the routed experts
-for each arm. The reference arm uses original MXFP4, and the other arms
-use decoded L19S and PixelML tensors. This controls for non-expert tensors
-and differences in published model packaging.
-
-1. Freeze a fresh set of short text, code, tool turns and long continuations.
-   Save exact input token IDs, scoring spans and template revision. Exclude
-   development prompts from the confirmation set.
-2. With shared routing and hidden states, measure error in selected experts
-   on real inputs. Then let each arm route normally and measure per-token
-   changes in reference log likelihood, top-token agreement and divergence.
-   Keep prompts paired and report the distribution across prompts.
-3. Run matched end-to-end tasks with independent success checks, fixed
-   budgets, shared sampling settings and paired seeds. Report failures,
-   elapsed time and cost per successful task, including tool calls and
-   retries. Use both single-user and concurrent traffic.
-4. Measure serving speed separately with native readers. Record warm and
-   cold prefill, committed generation rate, memory, SSD reads and queueing.
-   Reader or hardware differences can change the outcome independently
-   of weight error.
-
-None of these model-level claims follows from the current numerical panel.
+Follow the [frozen numerical protocol](fidelity.md). Compare the
+original checkpoint, L19S and Mia on identical prefix IDs. Report the
+original repeat, per-document results and incomplete arms. Establish
+reader support for the actual half-integer tiles before reporting Mia.
+Keep weight reconstruction, output distribution drift and runtime costs
+separate. A controlled experiment replacing just the routed experts is a
+different question from comparing whole checkpoint packages.
 
 ## DGPP
 

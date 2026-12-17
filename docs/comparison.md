@@ -27,6 +27,42 @@ input and output scale vectors and MUL1 markers. This gives 3.01684 and
 divides L19S record overhead equally across projections for accounting.
 These sizes exclude outer containers, runtime caches and all other tensors.
 
+## Mia 2.9 bpw
+
+We reused the same exposed ten experts for
+[Mia EXL3 v3](https://huggingface.co/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw/tree/deadcf390b3057d7d4b359ba26dc42fb9a071635).
+The reference energies and L19S sums match the PixelML run exactly.
+See the [per-matrix data](../benchmarks/mia.csv).
+
+| Sample | L19S | Mia | Lower L19S error |
+| --- | ---: | ---: | ---: |
+| Nine experts with 3-bit Mia trellises | 10.670% | 16.569% | 27/27 matrices |
+| Layer 22, expert 320 with 2.5-bit Mia trellises | 10.618% | 23.429% | 3/3 matrices |
+| All sampled weights | 10.665% | 17.380% | 30/30 matrices |
+| Expert outputs, synthetic inputs | 17.481% | 27.997% | 10/10 experts |
+
+Only one of the ten experts comes from the eight middle layers that
+use 2.5 bits. The pooled number underweights those layers. The smaller
+Mia expert takes 11,103,756 bytes versus 13,315,596 for its 3-bit
+counterparts and 13,345,536 for L19S. Comparing these errors alone
+cannot establish the better whole-model trade-off.
+
+A 40-word tile advances by two bits, then three, repeating 128 times.
+The 16-bit window at zero-based position i ends just before bit
+`floor(5*(i+1)/2)` in the 640-bit ring. See the
+[EXL3 format reference](https://github.com/turboderp-org/exllamav3/blob/01194eba7a506a160ec9e05c8e172f2361a0b519/tests/testlib/trellis.py).
+Direct unpacking matched 491,520 sampled codebook values across all
+30 matrices. This host check covers weight reconstruction. DGPP needs
+its own implementation to run the [model comparison](fidelity.md).
+
+To reproduce with the same original weights and L19S build used below,
+
+```sh
+python -m benchmarks.sample .cache/panel --models mia
+OPENBLAS_NUM_THREADS=3 python -m benchmarks.compare --model mia \
+  .cache/panel/official .cache/panel/mia .cache/build .cache/mia.csv
+```
+
 ## Inputs
 
 The panel predates this PixelML comparison. It reuses a sample from a

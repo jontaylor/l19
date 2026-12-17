@@ -27,6 +27,11 @@ L19 used 0.225% more bytes on this panel. These are numerical measurements.
 Language quality, coding success and inference speed require separate tests.
 See [inputs, raw results and reproduction](docs/comparison.md).
 
+The [Mia comparison](docs/comparison.md#mia-29-bpw) uses the same ten experts.
+The [full-vocabulary test](docs/fidelity.md) measures how much the
+next-token distribution changes on fixed public text. Its first run
+checks the measurement on eight positions in one document.
+
 ## Try it
 
 Use Linux, Python 3.10 or newer, and a C++20 compiler with OpenMP for CPU

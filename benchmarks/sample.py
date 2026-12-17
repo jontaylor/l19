@@ -1,4 +1,4 @@
-"""Fetch only pinned public panel tensors into two partial checkpoints."""
+"""Fetch only pinned public panel tensors into partial checkpoints."""
 
 import argparse
 import json
@@ -11,9 +11,15 @@ from urllib.request import Request, urlopen
 from l19.source import REVISION, ROLES
 
 from .compare import PANEL
+from .corpus import MODELS as REVISIONS
 
 MODELS = {
     "official": ("deepseek-ai/DeepSeek-V4.1-Flash-1214", REVISION, ["scale", "weight"]),
+    "mia": (
+        "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
+        REVISIONS["mia"],
+        ["mul1", "suh", "svh", "trellis"],
+    ),
     "pixel": (
         "PixelML/DeepSeek-V4.1-Flash-1214-EXL3-3bpw",
         "dd1c6a72d023d46de9d6206ba5b9d176f50b3b42",
@@ -73,14 +79,17 @@ def subset(url, names, expected):
     return struct.pack("<Q", len(h)) + h + body
 
 
-def fetch(root):
+def fetch(root, models=("official", "pixel")):
     pins = json.loads(PINS.read_bytes())
-    for model, (repo, revision, suffixes) in MODELS.items():
+    for model in models:
+        repo, revision, suffixes = MODELS[model]
         dest = root / model
         dest.mkdir(parents=True)
         index = {}
         for layer, expert in PANEL:
             filename = f"model-{layer + 3:05}-of-00048.safetensors"
+            if model == "mia":
+                filename = f"model-{layer + 1:05}-of-00041.safetensors"
             url = f"https://huggingface.co/{repo}/resolve/{revision}/{filename}"
             names = [
                 f"layers.{layer}.ffn.experts.{expert}.{role}.{suffix}"
@@ -98,4 +107,8 @@ def fetch(root):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("output", type=Path)
-    fetch(p.parse_args().output)
+    p.add_argument(
+        "--models", nargs="+", choices=sorted(MODELS), default=["official", "pixel"]
+    )
+    args = p.parse_args()
+    fetch(args.output, args.models)
