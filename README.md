@@ -1,33 +1,52 @@
 # L19
 
-L19 compresses the routed experts in **DeepSeek-V4.1-Flash-1214** directly
-from the released MXFP4 checkpoint. It needs no calibration corpus,
-activation capture or model inference. Different CPU and GPU workers can
-share a conversion and return the same fixed-size records.
+L19 is a new **3-bit quantisation method** for the routed experts in
+**DeepSeek-V4.1-Flash-1214**. Build your own quant directly from
+[DeepSeek's official MXFP4 weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522).
 
-The format is **L19S**, a three-bit trellis with a 19-bit state, per-page
-gain and sparse corrections. The routed expert payload costs **3.01684 bits
-per weight**, including record overhead. It requires an L19S reader.
-Standard EXL3 loaders cannot read these records. This repository builds the
-expert portion of a checkpoint. The remaining tensors, tokenizer, Engram
-tables and model runtime are separate.
+If you can't reproduce a community quant, it's hard to distinguish ordinary
+quantisation error from deliberate changes to the weights. That's a potential
+supply-chain attack vector. With L19 you can [inspect the encoder](l19/encode.py)
+and [compare hashes across builds](docs/format.md#files-and-provenance).
 
-## Numerical fidelity
+## Advantages
 
-In the [256-document comparison](docs/full-panel.md), L19S preserved the
-original model's next-token distribution more closely than Mia EXL3 v3
-2.9 bpw on **244 of 256 documents**. At 65,536 matched positions the
-mean full-vocabulary KL divergence from the original was **0.016021 nats**
-for L19S and **0.031816** for Mia. The direction held in all 16 category
-averages. This comparison includes differences in bit allocation,
-non-expert weights and runtimes. It measures numerical fidelity to the
-released checkpoint. It does not establish a difference in task success.
+### No calibration corpus required
 
-The [earlier 24-document pilot](docs/fidelity.md) used separate inputs.
-Its four Python files favoured Mia on average. The larger comparison
-favoured L19S on 12 of 16 new CPython files and on their mean.
+L19 works from the weights alone. You can [quantise a single expert](#try-it)
+without loading the full model, running inference or capturing activations.
 
-## Expert reconstruction
+In activation-based calibration, the sample text influences which errors
+the quantiser prioritises. English prose can activate a different mix of
+experts from Python code, so low error on prose can be misleading for a
+coding workload. The exact calibration samples often go unpublished,
+making that mismatch hard to spot.
+
+### Numerical fidelity
+
+Our **L19S** quant matched DeepSeek's original next-token probabilities
+more closely than
+[Mia EXL3 v3 2.9 bpw](https://huggingface.co/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw/tree/deadcf390b3057d7d4b359ba26dc42fb9a071635)
+on **244 of 256 documents** and on average in **all 16 categories**.
+
+Across [65,536 matched positions](docs/full-panel.md), mean KL divergence
+from the official model over the full vocabulary was **49.6% lower** for
+L19S (0.016021 nats) than for Mia (0.031816 nats).
+
+![Mean KL divergence from the official model by category. L19S had lower divergence than Mia in all 16 categories.](docs/fidelity-by-category.svg)
+
+[Category scores](docs/full-panel.md#where-the-difference-varies) ·
+[Per-document results](benchmarks/full-numerical.json)
+
+We compared complete model packages with different bit allocations,
+non-expert weights and runtimes. The results can't isolate the effect
+of calibration or tell us which model gives better answers.
+
+Mia had lower mean divergence on the four Python files in our
+[24-document pilot](docs/fidelity.md). In the larger run, L19S had the
+lower mean on 16 new CPython files and was closer on 12 of them.
+
+### Expert reconstruction
 
 On a fixed sample of 30 complete matrices, L19 had lower weight reconstruction
 error than the published PixelML 3 bpw checkpoint in all 30. Both were measured
@@ -43,6 +62,17 @@ Language quality, coding success and inference speed require separate tests.
 See [inputs, raw results and reproduction](docs/comparison.md).
 
 The [Mia comparison](docs/comparison.md#mia-29-bpw) uses the same ten experts.
+
+## What L19 builds
+
+The [L19S format](docs/format.md) uses a three-bit trellis with a 19-bit
+state, per-page gain and sparse corrections. The routed experts take
+**3.01684 bits per weight**, including record overhead. CPU and GPU workers
+can share a conversion, each producing fixed-size records.
+
+This repository builds only the routed experts. You need an L19S reader,
+the remaining tensors, tokenizer, Engram tables and model runtime. Standard
+EXL3 loaders cannot read L19S records.
 
 ## Try it
 

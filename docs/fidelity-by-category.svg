@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="646" viewBox="0 0 880 646" role="img" aria-labelledby="title desc">
+  <title id="title">Mean KL divergence from DeepSeek-V4.1-Flash-1214 by category</title>
+  <desc id="desc">Lower values mean a closer match to the official next-token distribution. L19S (circles) has lower mean divergence than Mia EXL3 v3 2.9 bpw (diamonds) in all 16 categories, with 16 documents per category.</desc>
+  <!-- Source: benchmarks/full-numerical.json, by_domain and overall, kl_nats. Scale: x = 232 + 7000 * KL. -->
+  <style>
+    text { font: 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #202b3c; font-variant-numeric: tabular-nums }
+    .bg { fill: #fff }
+    .summary { fill: #eef4fa }
+    .grid { stroke: #dde4ed; fill: none }
+    .gap { stroke: #a2b0c1; stroke-width: 3 }
+    .muted { fill: #52637a; font-size: 16px }
+    .bold, .total text { font-weight: bold }
+    .heading { font-size: 21px; font-weight: bold }
+    .l19 { fill: #0065bc }
+    .mia { fill: #ab470d }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3 }
+      .bg { fill: #0d1117 }
+      .summary { fill: #192535 }
+      .grid { stroke: #303b48 }
+      .gap { stroke: #65758b }
+      .muted { fill: #acbed1 }
+      .l19 { fill: #63b8ff }
+      .mia { fill: #ffab72 }
+    }
+    /* On small screens, use the score columns' space for larger labels. */
+    @media (max-width: 620px) {
+      text, .muted { font-size: 25px }
+      .heading { font-size: 29px }
+      .wide, .rows text.l19, .rows text.mia { display: none }
+      .direction { text-anchor: start; transform: translate(-834px, 37px) }
+      .key .l19 { transform: translate(-70px, -35px) }
+      .key .mia { transform: translate(-34px, -35px) }
+      .scale, .rows path, .rows circle { transform: translateX(174px) }
+    }
+  </style>
+  <rect class="bg" width="880" height="646"/>
+  <rect class="summary" x="6" y="590" width="868" height="48" rx="6"/>
+  <text class="heading" x="20" y="32">Mean KL divergence<tspan class="wide"> from the official model</tspan> (nats)</text>
+  <text class="muted direction" x="854" y="31" text-anchor="end">← Lower is better</text>
+  <text class="muted wide" x="20" y="68">Category</text>
+  <g class="key">
+    <circle class="l19" cx="699" cy="62" r="6"/>
+    <text class="bold l19" x="712" y="68">L19S</text>
+    <path class="mia" d="M800 55l7 7-7 7-7-7Z"/>
+    <text class="bold mia" x="814" y="68">Mia</text>
+  </g>
+  <path class="grid" d="M16 81H864"/>
+  <g class="scale" text-anchor="middle">
+    <path class="grid" d="M232 81V634 M302 81V634 M372 81V634 M442 81V634 M512 81V634 M582 81V634 M652 81V634"/>
+    <text class="muted" x="232" y="68">0</text>
+    <text class="muted" x="302" y="68">0.01</text>
+    <text class="muted" x="372" y="68">0.02</text>
+    <text class="muted" x="442" y="68">0.03</text>
+    <text class="muted" x="512" y="68">0.04</text>
+    <text class="muted" x="582" y="68">0.05</text>
+    <text class="muted" x="652" y="68">0.06</text>
+  </g>
+  <g class="rows">
+    <g transform="translate(0 102)">
+      <text x="20" y="6">CPython</text>
+      <path class="gap" d="M265.82 0H284.70"/>
+      <circle class="l19" cx="265.82" cy="0" r="6"/>
+      <path class="mia" d="M284.70 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0048</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0075</text>
+    </g>
+    <g transform="translate(0 133)">
+      <text x="20" y="6">Go</text>
+      <path class="gap" d="M268.54 0H288.49"/>
+      <circle class="l19" cx="268.54" cy="0" r="6"/>
+      <path class="mia" d="M288.49 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0052</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0081</text>
+    </g>
+    <g transform="translate(0 164)">
+      <text x="20" y="6">Numerical Python</text>
+      <path class="gap" d="M267.60 0H296.71"/>
+      <circle class="l19" cx="267.60" cy="0" r="6"/>
+      <path class="mia" d="M296.71 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0051</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0092</text>
+    </g>
+    <g transform="translate(0 195)">
+      <text x="20" y="6">Technical documentation</text>
+      <path class="gap" d="M277.82 0H324.94"/>
+      <circle class="l19" cx="277.82" cy="0" r="6"/>
+      <path class="mia" d="M324.94 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0065</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0133</text>
+    </g>
+    <g transform="translate(0 226)">
+      <text x="20" y="6">JSON</text>
+      <path class="gap" d="M289.95 0H340.08"/>
+      <circle class="l19" cx="289.95" cy="0" r="6"/>
+      <path class="mia" d="M340.08 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0083</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0154</text>
+    </g>
+    <g transform="translate(0 257)">
+      <text x="20" y="6">Lean</text>
+      <path class="gap" d="M289.09 0H360.94"/>
+      <circle class="l19" cx="289.09" cy="0" r="6"/>
+      <path class="mia" d="M360.94 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0082</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0184</text>
+    </g>
+    <g transform="translate(0 288)">
+      <text x="20" y="6">OpenCV C++</text>
+      <path class="gap" d="M299.73 0H367.77"/>
+      <circle class="l19" cx="299.73" cy="0" r="6"/>
+      <path class="mia" d="M367.77 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0097</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0194</text>
+    </g>
+    <g transform="translate(0 319)">
+      <text x="20" y="6">Internet standards</text>
+      <path class="gap" d="M370.55 0H525.75"/>
+      <circle class="l19" cx="370.55" cy="0" r="6"/>
+      <path class="mia" d="M525.75 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0198</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0420</text>
+    </g>
+    <g transform="translate(0 350)">
+      <text x="20" y="6">Arts</text>
+      <path class="gap" d="M383.25 0H527.18"/>
+      <circle class="l19" cx="383.25" cy="0" r="6"/>
+      <path class="mia" d="M527.18 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0216</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0422</text>
+    </g>
+    <g transform="translate(0 381)">
+      <text x="20" y="6">Science</text>
+      <path class="gap" d="M391.50 0H534.36"/>
+      <circle class="l19" cx="391.50" cy="0" r="6"/>
+      <path class="mia" d="M534.36 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0228</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0432</text>
+    </g>
+    <g transform="translate(0 412)">
+      <text x="20" y="6">English literature</text>
+      <path class="gap" d="M396.41 0H539.97"/>
+      <circle class="l19" cx="396.41" cy="0" r="6"/>
+      <path class="mia" d="M539.97 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0235</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0440</text>
+    </g>
+    <g transform="translate(0 443)">
+      <text x="20" y="6">Social sciences</text>
+      <path class="gap" d="M390.62 0H546.82"/>
+      <circle class="l19" cx="390.62" cy="0" r="6"/>
+      <path class="mia" d="M546.82 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0227</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0450</text>
+    </g>
+    <g transform="translate(0 474)">
+      <text x="20" y="6">German</text>
+      <path class="gap" d="M384.81 0H553.91"/>
+      <circle class="l19" cx="384.81" cy="0" r="6"/>
+      <path class="mia" d="M553.91 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0218</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0460</text>
+    </g>
+    <g transform="translate(0 505)">
+      <text x="20" y="6">History</text>
+      <path class="gap" d="M414.19 0H562.12"/>
+      <circle class="l19" cx="414.19" cy="0" r="6"/>
+      <path class="mia" d="M562.12 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0260</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0472</text>
+    </g>
+    <g transform="translate(0 536)">
+      <text x="20" y="6">French</text>
+      <path class="gap" d="M392.02 0H563.59"/>
+      <circle class="l19" cx="392.02" cy="0" r="6"/>
+      <path class="mia" d="M563.59 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0229</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0474</text>
+    </g>
+    <g transform="translate(0 567)">
+      <text x="20" y="6">Spanish</text>
+      <path class="gap" d="M424.45 0H658.02"/>
+      <circle class="l19" cx="424.45" cy="0" r="6"/>
+      <path class="mia" d="M658.02 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0275</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0609</text>
+    </g>
+    <g transform="translate(0 614)" class="total">
+      <text x="20" y="6">All 256 documents</text>
+      <path class="gap" d="M344.15 0H454.71"/>
+      <circle class="l19" cx="344.15" cy="0" r="6"/>
+      <path class="mia" d="M454.71 -7l7 7-7 7-7-7Z"/>
+      <text class="l19" x="750" y="6" text-anchor="end">0.0160</text>
+      <text class="mia" x="850" y="6" text-anchor="end">0.0318</text>
+    </g>
+  </g>
+</svg>
