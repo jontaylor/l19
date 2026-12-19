@@ -1,9 +1,14 @@
 # DeepSeek-V4.1-Flash-1214 L19S routed experts
 
-**Draft for an expert-only release.** This pack replaces the routed expert
-matrices in [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522).
-It requires the matching base model components and an L19S-aware reader.
-Standard Transformers and EXL3 loaders cannot directly serve it.
+An L19S expert pack replaces the routed expert matrices in
+[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522).
+Use the [converter](../README.md#run-a-conversion) to build one from the
+official weights. This repository ships no model weights or inference runtime.
+
+Inference requires a runtime that understands L19S and the matching base
+model components, including attention, shared experts, embeddings, Engram
+tables and tokenizer. Standard Transformers and EXL3 loaders cannot
+directly serve the pack.
 
 ## Contents
 
@@ -11,6 +16,8 @@ The complete expert pack covers all 40 layers and 384 routed experts per
 layer. Each expert has two rank records containing gate, up and down
 projections. The payload is 204,987,432,960 bytes across 80 layer files.
 The effective 3.01684 bits per weight applies to these projections only.
+The [manifest](release.md#compare-two-builds) records hashes for both
+ranks of every expert.
 
 The conversion reads the original MXFP4 tensors directly. Each page gets
 three exhaustive fixed-gain trellis searches. The encoder then selects
@@ -26,10 +33,12 @@ relative expert output error was 17.48% and 42.86% respectively.
 [Methods and measurements](comparison.md) give the sample, sizes,
 reproduction commands and caveats.
 
-These measurements describe the sampled projections. End-to-end language
-quality, reliability on tool tasks and performance with concurrent clients
-remain to be measured in a matched comparison. The underlying model's
-intended use and limitations also apply.
+In the [256-document comparison](full-panel.md), the model using L19S
+had lower mean KL divergence from the original than Mia EXL3 v3 2.9 bpw
+on 244 documents. That comparison includes differences in bit allocation,
+non-expert weights and runtimes. Neither experiment measures task success
+or interactive serving speed. The base model's intended use and limitations
+also apply.
 
 ## Reading one rank
 

@@ -7,7 +7,11 @@ L19 is a new **3-bit quantisation method** for the routed experts in
 If you can't reproduce a community quant, it's hard to distinguish ordinary
 quantisation error from deliberate changes to the weights. That's a potential
 supply-chain attack vector. With L19 you can [inspect the encoder](l19/encode.py)
-and [compare hashes across builds](docs/format.md#files-and-provenance).
+and [compare hashes across builds](docs/release.md#compare-two-builds).
+
+> **Running the model requires a separate L19S-compatible runtime.** This
+> repository includes the converter and a NumPy decoder for inspecting
+> experts. The DGPP build used in our benchmarks is currently private.
 
 ## Advantages
 
@@ -70,9 +74,9 @@ state, per-page gain and sparse corrections. The routed experts take
 **3.01684 bits per weight**, including record overhead. CPU and GPU workers
 can share a conversion, each producing fixed-size records.
 
-This repository builds only the routed experts. You need an L19S reader,
-the remaining tensors, tokenizer, Engram tables and model runtime. Standard
-EXL3 loaders cannot read L19S records.
+A complete [expert pack](docs/model-card.md) contains the routed experts
+only. You still need the remaining tensors, tokenizer and Engram tables.
+Standard EXL3 loaders cannot read L19S records.
 
 ## Try it
 
@@ -85,12 +89,14 @@ The native solver builds on first use and is cached under
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install .
+python -m l19.codebook
 l19 selftest
 ```
 
-The optional development test generates three distinct pages, repeats them
-to make a full rank half and checks the exact packet against a frozen digest.
-Workers start productive work immediately when they join.
+Both checks run offline. The first regenerates the [2 KiB codebook](docs/format.md#codebook)
+from published weight counts and compares every byte with the bundled copy.
+The self-test encodes a synthetic expert half and checks the packet against
+a known digest.
 
 To try one real expert without a full checkpoint, run these from the checkout.
 The download reads about 330 MB of public data and writes two partial snapshots.
@@ -112,7 +118,8 @@ seconds per half in one local run. The generated self-test is much faster.
 
 ## Run a conversion
 
-Keep the source snapshot immutable. The coordinator needs local storage
+Start with a [verified copy of the official weights](docs/release.md#check-the-inputs)
+and keep it immutable. The coordinator needs local storage
 with POSIX locking and SQLite support. A complete conversion writes
 204,987,432,960 bytes of packets plus a small ledger and manifest. Put the
 queue on a local SSD. Remote workers need neither a shared mount nor a copy
@@ -172,7 +179,7 @@ When all requested jobs have finished, run `l19 verify /data/run`. This
 reads each requested packet once, checks it against the recorded digest and
 writes `manifest.json`. Partial runs use sparse layer files. Only records in
 the manifest belong to the run. Keep the local ledger private. It includes
-the checkpoint path. See the [record and manifest specification](docs/format.md).
+the checkpoint path. See [verifying and sharing an expert pack](docs/release.md).
 
 ## Development
 
@@ -184,5 +191,13 @@ python -m pytest -q
 The suite runs offline. It includes an independent recurrence, corruption
 checks, a worker interruption and a framed transport test using local pipes.
 Live SSH, full model inference and GPU execution are outside this test suite.
-This is a private development release. Distribution terms and the
-[checkpoint release plan](docs/release.md) are pending.
+
+## Credits and licence
+
+L19 builds on the hybrid trellis lookup in [QTIP](https://arxiv.org/abs/2406.11235v4)
+by Albert Tseng, Qingyao Sun, David Hou and Christopher De Sa. The
+[format specification](docs/format.md#codebook) explains how L19 chooses
+its magnitude pairs from DeepSeek weights.
+
+The converter is available under the [MIT licence](LICENSE). See the
+[third-party notices](THIRD_PARTY_NOTICES.md) for DeepSeek and ExLlamaV3.

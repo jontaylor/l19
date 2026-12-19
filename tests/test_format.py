@@ -2,8 +2,13 @@ import numpy as np
 import pytest
 
 from l19 import packet as p
+from l19.codebook import generate
 from l19.encode import corrections, select
 from l19.source import half, join, projection
+
+
+def test_codebook_from_weight_counts():
+    assert generate() == p.BOOK
 
 
 def test_positions():

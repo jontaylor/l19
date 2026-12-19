@@ -1,55 +1,71 @@
-# Private release plan
+# Verifying and sharing an L19S expert pack
 
-## Converter
+## Check the inputs
 
-The repository contains format code, native kernels, a fixed 2 KiB
-codebook, a generated fixture, numerical measurements and digests.
-The checkpoint and machine-specific services stay outside the repository.
-Before a public release, choose distribution terms, document codebook
-provenance and review the notices for the code and data that will ship.
+Start with [DeepSeek's official 1214 release](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522).
+For a complete local snapshot, the optional
+[Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/en/guides/cli)
+can check the files against that exact revision. This reads the full
+snapshot and contacts the Hub for file metadata.
 
-For each newly built backend, run the development packet and regenerate
-the first pair in the [comparison](comparison.md). Record the compiler,
-hardware, peak memory, exact hashes and wall time. A development check
-belongs with the build. Reconnecting the same worker needs no test job.
-The packaged NEON and CUDA paths still need native checks. Exercise the
-SSH command between two machines before advertising network throughput.
+```sh
+hf cache verify deepseek-ai/DeepSeek-V4.1-Flash-1214 \
+  --revision 1589ebaad349c28fa53ee02584ff0b48c1728522 \
+  --local-dir /data/official --fail-on-missing-files
+```
 
-## Hugging Face
+The [single-expert example](../README.md#try-it) downloads a partial
+snapshot instead. Its downloader checks the selected tensors against
+[recorded hashes](../benchmarks/digests.json).
 
-Start with an independently usable expert pack and a documented compatible
-reader. The [draft model card](model-card.md) describes this scope.
-Stage the two rank directories, a portable manifest, card, licence and
-required notices in a fresh directory. Keep source paths, ledgers, locks,
-service configuration and operational logs out. Recompute the staged file
-digests and test loading from the staged directory on a clean machine.
-The existing server backup contains additional data and private deployment
-metadata. Copying it wholesale would mix the formats.
+Keep the input snapshot immutable during conversion. L19 checks for
+changes to the index and shard metadata when workers connect. It relies
+on you to establish the source's authenticity and to use trusted workers.
 
-A complete model release would additionally need the matching tokenizer,
-configuration, shared weights, embeddings, Engram data, attention and
-draft paths. Identify what comes from the base checkpoint and which
-components a user must acquire separately. Document the exact model and
-reader revisions, startup command, host memory and SSD footprint.
+## Compare two builds
 
-## Model-level comparison
+Run [the conversion](../README.md#run-a-conversion) independently in
+two directories with the same source revision and selection of experts
+and ranks. Once both have finished, run the following on the coordinators
+and compare the two manifests.
 
-Follow the [frozen numerical protocol](fidelity.md). Compare the
-original checkpoint, L19S and Mia on identical prefix IDs. Report the
-original repeat, per-document results and incomplete arms. Establish
-reader support for the actual half-integer tiles before reporting Mia.
-Keep weight reconstruction, output distribution drift and runtime costs
-separate. A controlled experiment replacing just the routed experts is a
-different question from comparing whole checkpoint packages.
+```sh
+l19 verify /data/build-a
+l19 verify /data/build-b
+cmp /data/build-a/manifest.json /data/build-b/manifest.json
+```
 
-## DGPP
+Each `verify` checks the saved packets against that build's ledger and
+writes a manifest in rank, layer and expert order. A successful `cmp`
+prints nothing. The manifest omits paths, timings and worker identities.
 
-Keep the converter independent of the runtime. For upstream work, compare
-the current upstream code with the private serving changes first. Separate
-format-independent changes from support for L19S. Candidate changes include
-preserving tool identity through streaming and replay, scheduling a short
-request during long prefill, and loading one L19S packet through an opt-in
-reader. Retain only differences still present upstream. Give each proposed
-change its own small reproduction, relevant correctness checks and matched
-before/after measurements. Keep model files and private configuration out
-of patches.
+If the manifests differ, first check that both cover the same records.
+Then compare these SHA-256 fields for the affected rank, layer and expert.
+
+| Field | What it covers |
+| --- | --- |
+| `input_i16_sha256` | Original expert half in L19's integer units |
+| `packet_sha256` | Exact bytes of the saved L19S record |
+| `coeff_i16_sha256` | Reconstructed coefficients in the same integer units |
+
+The [record specification](format.md#files-and-provenance) defines the
+integer encoding. A manifest supplied alongside a download is a claim
+about its contents. To check a downloaded full pack against your own
+verified build, compare the actual files too.
+
+```sh
+diff -qr /data/build-a/rank-0 /data/download/rank-0
+diff -qr /data/build-a/rank-1 /data/download/rank-1
+```
+
+## Share a full pack
+
+Check that `manifest.json` has `"full": true` and lists 30,720 records.
+Partial builds use sparse files whose unrequested regions are unspecified.
+
+Copy just `rank-0/`, `rank-1/` and `manifest.json` into a clean directory.
+Keep the SQLite ledger, locks and logs local. The ledger includes the
+source path. Include the [DeepSeek licence notice](../THIRD_PARTY_NOTICES.md#deepseek),
+the source revision, L19 commit and conversion command. Describe the
+[pack contents and runtime requirements](model-card.md) so readers know
+which other components they need.

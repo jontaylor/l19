@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,6 +9,8 @@ description = "Calibration-free trellis compression of DeepSeek-V4.1-Flash-1214 
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26"]
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 
 [project.scripts]
 l19 = "l19.cli:main"
@@ -19,6 +21,7 @@ fidelity = ["tokenizers==0.22.2"]
 
 [tool.setuptools]
 packages = ["l19"]
+include-package-data = false
 
 [tool.setuptools.package-data]
 l19 = ["native/*.cpp", "native/*.hpp", "native/*.cu", "native/lut.bin"]

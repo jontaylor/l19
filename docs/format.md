@@ -33,6 +33,61 @@ is scored with the actual top 7,642 squared errors removed. Ties at the
 cutoff favour earlier coefficients. Exhaustive fixed-gain fitting does
 not guarantee the joint optimum over paths, gains and corrections.
 
+## Codebook
+
+Every L19S record contains the same [2,048-byte table](../l19/native/lut.bin).
+The [generator](../l19/codebook.py) needs only NumPy and the 19 counts in
+its source. Run the first command to check the bundled table byte for byte.
+The second writes a separate copy to a new file.
+
+```sh
+python -m l19.codebook
+python -m l19.codebook --output regenerated.bin
+```
+
+The expected SHA-256 is
+`d6d1121274cc6cb9806ad07a51b4b18d3d07cc1c571e564803dcecbecc8d7fef`.
+
+### Where the counts came from
+
+We fixed the codebook during development on
+[DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518).
+The 1214 converter reuses it unchanged. Building a quant requires only the
+1214 weights. No text or activations enter either step.
+
+We counted the decoded MXFP4 values in 128 rank-zero expert halves,
+pooling 2,264,924,160 gate, up and down weights. Use the first 1,152 rows
+of w1 and w3 and the first 1,152 columns of w2. Count both signs of zero
+together. Layer and expert indices start at zero and the ranges include
+both endpoints.
+
+| Layer | Experts |
+| ---: | ---: |
+| 0 | 0–31 |
+| 4 | 260–291 |
+| 24 | 205–236 |
+| 39 | 352–383 |
+
+### From counts to bytes
+
+1. Keep the 19 most frequent signed values, expressed in units of 1/256.
+   Give each one slot in a 2,048-slot table. Divide the remaining slots
+   in proportion to their counts, rounding down and assigning any leftover
+   slots to the largest fractional remainders.
+2. Combine opposite signs to get ten magnitude counts. For each ordered
+   pair with counts `a` and `b`, the target number of entries is
+   `1024 × (a / 2048) × (b / 2048)`. Start with one entry per pair.
+   Assign each remaining entry to the pair furthest below target, breaking
+   ties by the smaller first magnitude, then the smaller second.
+3. List the 1,024 pairs in that same magnitude order. Shuffle their indices
+   with NumPy's `Generator(PCG64(17)).permutation`. Write two unsigned bytes
+   per pair, first magnitude then second.
+
+The idea of computing a lookup index from the trellis state follows
+[QTIP, section 3.1.2, algorithm 3](https://arxiv.org/html/2406.11235v4#S3.SS1.SSS2).
+L19S uses a multiplicative hash, the discrete magnitudes above and two
+sign bits from the hash. The [search](#search) specifies the bit positions.
+
 ## Binary record
 
 Integers are little-endian. Padding is zero. One record occupies 6,672,768
@@ -66,9 +121,8 @@ After verification, `manifest.json` gives the requested keys and SHA-256
 digests of the input integer stream, record bytes and decoded integer
 stream. The input and output integer hashes use signed little-endian int16
 and collapse signed zero to zero. The packets preserve sign bits from
-the trellis. The standalone manifest has its own schema, `l19s-routed-v1`.
-An existing private DGPP deployment additionally expects loader-specific
-metadata and the remaining model tensors.
+the trellis. The manifest uses the `l19s-routed-v1` schema. See
+[how to compare two builds](release.md#compare-two-builds).
 
 Work is coordinated locally using SQLite and POSIX byte-range locks,
 one coordinator process per worker. A packet is written to its final
